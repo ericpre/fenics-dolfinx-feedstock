@@ -20,8 +20,6 @@ recipe:
 source:
   url: https://github.com/fenics/dolfinx/archive/refs/tags/v${{ version }}.tar.gz
   sha256: 4df167823d316da519c1b2f8d5d0afc20de1405de601dab51da67a405b25cc2f
-  patches:
-    - remove-symlink.patch # windows can't handle symlinks
 
 build:
   number: ${{ (build | int + 100) if scalar == 'real' else build }}
@@ -220,7 +218,8 @@ outputs:
           run:
             - python ${{ "3.13.*" if build_abi3 else "" }}
             - pip
-            - pytest >=6
+            # DOLFINx 0.11 passes NumPy scalars as pytest.approx tolerances.
+            - pytest >=6,<9
             - if: win
               then:
                 # workaround pip check on Windows
