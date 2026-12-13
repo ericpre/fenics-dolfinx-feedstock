@@ -38,312 +38,618 @@ description = "List contents of all packages found in rattler-build build direct
 [feature.build.tasks.build]
 cmd = "rattler-build build --recipe recipe"
 description = "Build fenics-dolfinx-feedstock directly (without setup scripts), no particular variant specified"
-[feature.build.tasks."build-linux_64_mpimpichpython3.11.____cpythonscalarcomplex"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_mpimpichpython3.11.____cpythonscalarcomplex.yaml --target-platform linux-64"
-description = "Build fenics-dolfinx-feedstock with variant linux_64_mpimpichpython3.11.____cpythonscalarcomplex directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_mpimpichpython3.11.____cpythonscalarcomplex"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_mpimpichpython3.11.____cpythonscalarcomplex.yaml --target-platform linux-64"
-description = "Debug fenics-dolfinx-feedstock with variant linux_64_mpimpichpython3.11.____cpythonscalarcomplex directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_mpimpichpython3.11.____cpythonscalarcomplex"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_mpimpichpython3.11.____cpythonscalarcomplex.yaml"
-description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_64_mpimpichpython3.11.____cpythonscalarcomplex"
-[feature.build.tasks."build-linux_64_mpimpichpython3.11.____cpythonscalarreal"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_mpimpichpython3.11.____cpythonscalarreal.yaml --target-platform linux-64"
-description = "Build fenics-dolfinx-feedstock with variant linux_64_mpimpichpython3.11.____cpythonscalarreal directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_mpimpichpython3.11.____cpythonscalarreal"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_mpimpichpython3.11.____cpythonscalarreal.yaml --target-platform linux-64"
-description = "Debug fenics-dolfinx-feedstock with variant linux_64_mpimpichpython3.11.____cpythonscalarreal directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_mpimpichpython3.11.____cpythonscalarreal"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_mpimpichpython3.11.____cpythonscalarreal.yaml"
-description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_64_mpimpichpython3.11.____cpythonscalarreal"
-[feature.build.tasks."build-linux_64_mpimpichpython3.12.____cpythonscalarcomplex"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_mpimpichpython3.12.____cpythonscalarcomplex.yaml --target-platform linux-64"
-description = "Build fenics-dolfinx-feedstock with variant linux_64_mpimpichpython3.12.____cpythonscalarcomplex directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_mpimpichpython3.12.____cpythonscalarcomplex"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_mpimpichpython3.12.____cpythonscalarcomplex.yaml --target-platform linux-64"
-description = "Debug fenics-dolfinx-feedstock with variant linux_64_mpimpichpython3.12.____cpythonscalarcomplex directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_mpimpichpython3.12.____cpythonscalarcomplex"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_mpimpichpython3.12.____cpythonscalarcomplex.yaml"
-description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_64_mpimpichpython3.12.____cpythonscalarcomplex"
-[feature.build.tasks."build-linux_64_mpimpichpython3.12.____cpythonscalarreal"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_mpimpichpython3.12.____cpythonscalarreal.yaml --target-platform linux-64"
-description = "Build fenics-dolfinx-feedstock with variant linux_64_mpimpichpython3.12.____cpythonscalarreal directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_mpimpichpython3.12.____cpythonscalarreal"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_mpimpichpython3.12.____cpythonscalarreal.yaml --target-platform linux-64"
-description = "Debug fenics-dolfinx-feedstock with variant linux_64_mpimpichpython3.12.____cpythonscalarreal directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_mpimpichpython3.12.____cpythonscalarreal"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_mpimpichpython3.12.____cpythonscalarreal.yaml"
-description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_64_mpimpichpython3.12.____cpythonscalarreal"
-[feature.build.tasks."build-linux_64_mpiopenmpipython3.11.____cpythonscalarcomplex"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_mpiopenmpipython3.11.____cpythonscalarcomplex.yaml --target-platform linux-64"
-description = "Build fenics-dolfinx-feedstock with variant linux_64_mpiopenmpipython3.11.____cpythonscalarcomplex directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_mpiopenmpipython3.11.____cpythonscalarcomplex"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_mpiopenmpipython3.11.____cpythonscalarcomplex.yaml --target-platform linux-64"
-description = "Debug fenics-dolfinx-feedstock with variant linux_64_mpiopenmpipython3.11.____cpythonscalarcomplex directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_mpiopenmpipython3.11.____cpythonscalarcomplex"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_mpiopenmpipython3.11.____cpythonscalarcomplex.yaml"
-description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_64_mpiopenmpipython3.11.____cpythonscalarcomplex"
-[feature.build.tasks."build-linux_64_mpiopenmpipython3.11.____cpythonscalarreal"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_mpiopenmpipython3.11.____cpythonscalarreal.yaml --target-platform linux-64"
-description = "Build fenics-dolfinx-feedstock with variant linux_64_mpiopenmpipython3.11.____cpythonscalarreal directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_mpiopenmpipython3.11.____cpythonscalarreal"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_mpiopenmpipython3.11.____cpythonscalarreal.yaml --target-platform linux-64"
-description = "Debug fenics-dolfinx-feedstock with variant linux_64_mpiopenmpipython3.11.____cpythonscalarreal directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_mpiopenmpipython3.11.____cpythonscalarreal"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_mpiopenmpipython3.11.____cpythonscalarreal.yaml"
-description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_64_mpiopenmpipython3.11.____cpythonscalarreal"
-[feature.build.tasks."build-linux_64_mpiopenmpipython3.12.____cpythonscalarcomplex"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_mpiopenmpipython3.12.____cpythonscalarcomplex.yaml --target-platform linux-64"
-description = "Build fenics-dolfinx-feedstock with variant linux_64_mpiopenmpipython3.12.____cpythonscalarcomplex directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_mpiopenmpipython3.12.____cpythonscalarcomplex"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_mpiopenmpipython3.12.____cpythonscalarcomplex.yaml --target-platform linux-64"
-description = "Debug fenics-dolfinx-feedstock with variant linux_64_mpiopenmpipython3.12.____cpythonscalarcomplex directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_mpiopenmpipython3.12.____cpythonscalarcomplex"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_mpiopenmpipython3.12.____cpythonscalarcomplex.yaml"
-description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_64_mpiopenmpipython3.12.____cpythonscalarcomplex"
-[feature.build.tasks."build-linux_64_mpiopenmpipython3.12.____cpythonscalarreal"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_mpiopenmpipython3.12.____cpythonscalarreal.yaml --target-platform linux-64"
-description = "Build fenics-dolfinx-feedstock with variant linux_64_mpiopenmpipython3.12.____cpythonscalarreal directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_mpiopenmpipython3.12.____cpythonscalarreal"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_mpiopenmpipython3.12.____cpythonscalarreal.yaml --target-platform linux-64"
-description = "Debug fenics-dolfinx-feedstock with variant linux_64_mpiopenmpipython3.12.____cpythonscalarreal directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_mpiopenmpipython3.12.____cpythonscalarreal"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_mpiopenmpipython3.12.____cpythonscalarreal.yaml"
-description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_64_mpiopenmpipython3.12.____cpythonscalarreal"
-[feature.build.tasks."build-linux_aarch64_mpimpichpython3.11.____cpythonscalarcomplex"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_mpimpichpython3.11.____cpythonscalarcomplex.yaml --target-platform linux-aarch64"
-description = "Build fenics-dolfinx-feedstock with variant linux_aarch64_mpimpichpython3.11.____cpythonscalarcomplex directly (without setup scripts)"
-[feature.build.tasks."debug-linux_aarch64_mpimpichpython3.11.____cpythonscalarcomplex"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_mpimpichpython3.11.____cpythonscalarcomplex.yaml --target-platform linux-aarch64"
-description = "Debug fenics-dolfinx-feedstock with variant linux_aarch64_mpimpichpython3.11.____cpythonscalarcomplex directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_aarch64_mpimpichpython3.11.____cpythonscalarcomplex"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_mpimpichpython3.11.____cpythonscalarcomplex.yaml"
-description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_aarch64_mpimpichpython3.11.____cpythonscalarcomplex"
-[feature.build.tasks."build-linux_aarch64_mpimpichpython3.11.____cpythonscalarreal"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_mpimpichpython3.11.____cpythonscalarreal.yaml --target-platform linux-aarch64"
-description = "Build fenics-dolfinx-feedstock with variant linux_aarch64_mpimpichpython3.11.____cpythonscalarreal directly (without setup scripts)"
-[feature.build.tasks."debug-linux_aarch64_mpimpichpython3.11.____cpythonscalarreal"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_mpimpichpython3.11.____cpythonscalarreal.yaml --target-platform linux-aarch64"
-description = "Debug fenics-dolfinx-feedstock with variant linux_aarch64_mpimpichpython3.11.____cpythonscalarreal directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_aarch64_mpimpichpython3.11.____cpythonscalarreal"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_mpimpichpython3.11.____cpythonscalarreal.yaml"
-description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_aarch64_mpimpichpython3.11.____cpythonscalarreal"
-[feature.build.tasks."build-linux_aarch64_mpimpichpython3.12.____cpythonscalarcomplex"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_mpimpichpython3.12.____cpythonscalarcomplex.yaml --target-platform linux-aarch64"
-description = "Build fenics-dolfinx-feedstock with variant linux_aarch64_mpimpichpython3.12.____cpythonscalarcomplex directly (without setup scripts)"
-[feature.build.tasks."debug-linux_aarch64_mpimpichpython3.12.____cpythonscalarcomplex"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_mpimpichpython3.12.____cpythonscalarcomplex.yaml --target-platform linux-aarch64"
-description = "Debug fenics-dolfinx-feedstock with variant linux_aarch64_mpimpichpython3.12.____cpythonscalarcomplex directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_aarch64_mpimpichpython3.12.____cpythonscalarcomplex"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_mpimpichpython3.12.____cpythonscalarcomplex.yaml"
-description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_aarch64_mpimpichpython3.12.____cpythonscalarcomplex"
-[feature.build.tasks."build-linux_aarch64_mpimpichpython3.12.____cpythonscalarreal"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_mpimpichpython3.12.____cpythonscalarreal.yaml --target-platform linux-aarch64"
-description = "Build fenics-dolfinx-feedstock with variant linux_aarch64_mpimpichpython3.12.____cpythonscalarreal directly (without setup scripts)"
-[feature.build.tasks."debug-linux_aarch64_mpimpichpython3.12.____cpythonscalarreal"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_mpimpichpython3.12.____cpythonscalarreal.yaml --target-platform linux-aarch64"
-description = "Debug fenics-dolfinx-feedstock with variant linux_aarch64_mpimpichpython3.12.____cpythonscalarreal directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_aarch64_mpimpichpython3.12.____cpythonscalarreal"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_mpimpichpython3.12.____cpythonscalarreal.yaml"
-description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_aarch64_mpimpichpython3.12.____cpythonscalarreal"
-[feature.build.tasks."build-linux_aarch64_mpiopenmpipython3.11.____cpythonscalarcomplex"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_mpiopenmpipython3.11.____cpythonscalarcomplex.yaml --target-platform linux-aarch64"
-description = "Build fenics-dolfinx-feedstock with variant linux_aarch64_mpiopenmpipython3.11.____cpythonscalarcomplex directly (without setup scripts)"
-[feature.build.tasks."debug-linux_aarch64_mpiopenmpipython3.11.____cpythonscalarcomplex"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_mpiopenmpipython3.11.____cpythonscalarcomplex.yaml --target-platform linux-aarch64"
-description = "Debug fenics-dolfinx-feedstock with variant linux_aarch64_mpiopenmpipython3.11.____cpythonscalarcomplex directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_aarch64_mpiopenmpipython3.11.____cpythonscalarcomplex"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_mpiopenmpipython3.11.____cpythonscalarcomplex.yaml"
-description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_aarch64_mpiopenmpipython3.11.____cpythonscalarcomplex"
-[feature.build.tasks."build-linux_aarch64_mpiopenmpipython3.11.____cpythonscalarreal"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_mpiopenmpipython3.11.____cpythonscalarreal.yaml --target-platform linux-aarch64"
-description = "Build fenics-dolfinx-feedstock with variant linux_aarch64_mpiopenmpipython3.11.____cpythonscalarreal directly (without setup scripts)"
-[feature.build.tasks."debug-linux_aarch64_mpiopenmpipython3.11.____cpythonscalarreal"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_mpiopenmpipython3.11.____cpythonscalarreal.yaml --target-platform linux-aarch64"
-description = "Debug fenics-dolfinx-feedstock with variant linux_aarch64_mpiopenmpipython3.11.____cpythonscalarreal directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_aarch64_mpiopenmpipython3.11.____cpythonscalarreal"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_mpiopenmpipython3.11.____cpythonscalarreal.yaml"
-description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_aarch64_mpiopenmpipython3.11.____cpythonscalarreal"
-[feature.build.tasks."build-linux_aarch64_mpiopenmpipython3.12.____cpythonscalarcomplex"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_mpiopenmpipython3.12.____cpythonscalarcomplex.yaml --target-platform linux-aarch64"
-description = "Build fenics-dolfinx-feedstock with variant linux_aarch64_mpiopenmpipython3.12.____cpythonscalarcomplex directly (without setup scripts)"
-[feature.build.tasks."debug-linux_aarch64_mpiopenmpipython3.12.____cpythonscalarcomplex"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_mpiopenmpipython3.12.____cpythonscalarcomplex.yaml --target-platform linux-aarch64"
-description = "Debug fenics-dolfinx-feedstock with variant linux_aarch64_mpiopenmpipython3.12.____cpythonscalarcomplex directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_aarch64_mpiopenmpipython3.12.____cpythonscalarcomplex"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_mpiopenmpipython3.12.____cpythonscalarcomplex.yaml"
-description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_aarch64_mpiopenmpipython3.12.____cpythonscalarcomplex"
-[feature.build.tasks."build-linux_aarch64_mpiopenmpipython3.12.____cpythonscalarreal"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_mpiopenmpipython3.12.____cpythonscalarreal.yaml --target-platform linux-aarch64"
-description = "Build fenics-dolfinx-feedstock with variant linux_aarch64_mpiopenmpipython3.12.____cpythonscalarreal directly (without setup scripts)"
-[feature.build.tasks."debug-linux_aarch64_mpiopenmpipython3.12.____cpythonscalarreal"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_mpiopenmpipython3.12.____cpythonscalarreal.yaml --target-platform linux-aarch64"
-description = "Debug fenics-dolfinx-feedstock with variant linux_aarch64_mpiopenmpipython3.12.____cpythonscalarreal directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_aarch64_mpiopenmpipython3.12.____cpythonscalarreal"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_mpiopenmpipython3.12.____cpythonscalarreal.yaml"
-description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_aarch64_mpiopenmpipython3.12.____cpythonscalarreal"
-[feature.build.tasks."build-osx_64_mpimpichpython3.11.____cpythonscalarcomplex"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_mpimpichpython3.11.____cpythonscalarcomplex.yaml --target-platform osx-64"
-description = "Build fenics-dolfinx-feedstock with variant osx_64_mpimpichpython3.11.____cpythonscalarcomplex directly (without setup scripts)"
-[feature.build.tasks."debug-osx_64_mpimpichpython3.11.____cpythonscalarcomplex"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_64_mpimpichpython3.11.____cpythonscalarcomplex.yaml --target-platform osx-64"
-description = "Debug fenics-dolfinx-feedstock with variant osx_64_mpimpichpython3.11.____cpythonscalarcomplex directly (without setup scripts)"
-[feature.build.tasks."inspect-osx_64_mpimpichpython3.11.____cpythonscalarcomplex"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_64_mpimpichpython3.11.____cpythonscalarcomplex.yaml"
-description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_64_mpimpichpython3.11.____cpythonscalarcomplex"
-[feature.build.tasks."build-osx_64_mpimpichpython3.11.____cpythonscalarreal"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_mpimpichpython3.11.____cpythonscalarreal.yaml --target-platform osx-64"
-description = "Build fenics-dolfinx-feedstock with variant osx_64_mpimpichpython3.11.____cpythonscalarreal directly (without setup scripts)"
-[feature.build.tasks."debug-osx_64_mpimpichpython3.11.____cpythonscalarreal"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_64_mpimpichpython3.11.____cpythonscalarreal.yaml --target-platform osx-64"
-description = "Debug fenics-dolfinx-feedstock with variant osx_64_mpimpichpython3.11.____cpythonscalarreal directly (without setup scripts)"
-[feature.build.tasks."inspect-osx_64_mpimpichpython3.11.____cpythonscalarreal"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_64_mpimpichpython3.11.____cpythonscalarreal.yaml"
-description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_64_mpimpichpython3.11.____cpythonscalarreal"
-[feature.build.tasks."build-osx_64_mpimpichpython3.12.____cpythonscalarcomplex"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_mpimpichpython3.12.____cpythonscalarcomplex.yaml --target-platform osx-64"
-description = "Build fenics-dolfinx-feedstock with variant osx_64_mpimpichpython3.12.____cpythonscalarcomplex directly (without setup scripts)"
-[feature.build.tasks."debug-osx_64_mpimpichpython3.12.____cpythonscalarcomplex"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_64_mpimpichpython3.12.____cpythonscalarcomplex.yaml --target-platform osx-64"
-description = "Debug fenics-dolfinx-feedstock with variant osx_64_mpimpichpython3.12.____cpythonscalarcomplex directly (without setup scripts)"
-[feature.build.tasks."inspect-osx_64_mpimpichpython3.12.____cpythonscalarcomplex"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_64_mpimpichpython3.12.____cpythonscalarcomplex.yaml"
-description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_64_mpimpichpython3.12.____cpythonscalarcomplex"
-[feature.build.tasks."build-osx_64_mpimpichpython3.12.____cpythonscalarreal"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_mpimpichpython3.12.____cpythonscalarreal.yaml --target-platform osx-64"
-description = "Build fenics-dolfinx-feedstock with variant osx_64_mpimpichpython3.12.____cpythonscalarreal directly (without setup scripts)"
-[feature.build.tasks."debug-osx_64_mpimpichpython3.12.____cpythonscalarreal"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_64_mpimpichpython3.12.____cpythonscalarreal.yaml --target-platform osx-64"
-description = "Debug fenics-dolfinx-feedstock with variant osx_64_mpimpichpython3.12.____cpythonscalarreal directly (without setup scripts)"
-[feature.build.tasks."inspect-osx_64_mpimpichpython3.12.____cpythonscalarreal"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_64_mpimpichpython3.12.____cpythonscalarreal.yaml"
-description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_64_mpimpichpython3.12.____cpythonscalarreal"
-[feature.build.tasks."build-osx_64_mpiopenmpipython3.11.____cpythonscalarcomplex"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_mpiopenmpipython3.11.____cpythonscalarcomplex.yaml --target-platform osx-64"
-description = "Build fenics-dolfinx-feedstock with variant osx_64_mpiopenmpipython3.11.____cpythonscalarcomplex directly (without setup scripts)"
-[feature.build.tasks."debug-osx_64_mpiopenmpipython3.11.____cpythonscalarcomplex"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_64_mpiopenmpipython3.11.____cpythonscalarcomplex.yaml --target-platform osx-64"
-description = "Debug fenics-dolfinx-feedstock with variant osx_64_mpiopenmpipython3.11.____cpythonscalarcomplex directly (without setup scripts)"
-[feature.build.tasks."inspect-osx_64_mpiopenmpipython3.11.____cpythonscalarcomplex"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_64_mpiopenmpipython3.11.____cpythonscalarcomplex.yaml"
-description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_64_mpiopenmpipython3.11.____cpythonscalarcomplex"
-[feature.build.tasks."build-osx_64_mpiopenmpipython3.11.____cpythonscalarreal"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_mpiopenmpipython3.11.____cpythonscalarreal.yaml --target-platform osx-64"
-description = "Build fenics-dolfinx-feedstock with variant osx_64_mpiopenmpipython3.11.____cpythonscalarreal directly (without setup scripts)"
-[feature.build.tasks."debug-osx_64_mpiopenmpipython3.11.____cpythonscalarreal"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_64_mpiopenmpipython3.11.____cpythonscalarreal.yaml --target-platform osx-64"
-description = "Debug fenics-dolfinx-feedstock with variant osx_64_mpiopenmpipython3.11.____cpythonscalarreal directly (without setup scripts)"
-[feature.build.tasks."inspect-osx_64_mpiopenmpipython3.11.____cpythonscalarreal"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_64_mpiopenmpipython3.11.____cpythonscalarreal.yaml"
-description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_64_mpiopenmpipython3.11.____cpythonscalarreal"
-[feature.build.tasks."build-osx_64_mpiopenmpipython3.12.____cpythonscalarcomplex"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_mpiopenmpipython3.12.____cpythonscalarcomplex.yaml --target-platform osx-64"
-description = "Build fenics-dolfinx-feedstock with variant osx_64_mpiopenmpipython3.12.____cpythonscalarcomplex directly (without setup scripts)"
-[feature.build.tasks."debug-osx_64_mpiopenmpipython3.12.____cpythonscalarcomplex"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_64_mpiopenmpipython3.12.____cpythonscalarcomplex.yaml --target-platform osx-64"
-description = "Debug fenics-dolfinx-feedstock with variant osx_64_mpiopenmpipython3.12.____cpythonscalarcomplex directly (without setup scripts)"
-[feature.build.tasks."inspect-osx_64_mpiopenmpipython3.12.____cpythonscalarcomplex"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_64_mpiopenmpipython3.12.____cpythonscalarcomplex.yaml"
-description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_64_mpiopenmpipython3.12.____cpythonscalarcomplex"
-[feature.build.tasks."build-osx_64_mpiopenmpipython3.12.____cpythonscalarreal"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_mpiopenmpipython3.12.____cpythonscalarreal.yaml --target-platform osx-64"
-description = "Build fenics-dolfinx-feedstock with variant osx_64_mpiopenmpipython3.12.____cpythonscalarreal directly (without setup scripts)"
-[feature.build.tasks."debug-osx_64_mpiopenmpipython3.12.____cpythonscalarreal"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_64_mpiopenmpipython3.12.____cpythonscalarreal.yaml --target-platform osx-64"
-description = "Debug fenics-dolfinx-feedstock with variant osx_64_mpiopenmpipython3.12.____cpythonscalarreal directly (without setup scripts)"
-[feature.build.tasks."inspect-osx_64_mpiopenmpipython3.12.____cpythonscalarreal"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_64_mpiopenmpipython3.12.____cpythonscalarreal.yaml"
-description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_64_mpiopenmpipython3.12.____cpythonscalarreal"
-[feature.build.tasks."build-osx_arm64_mpimpichpython3.11.____cpythonscalarcomplex"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/osx_arm64_mpimpichpython3.11.____cpythonscalarcomplex.yaml --target-platform osx-arm64"
-description = "Build fenics-dolfinx-feedstock with variant osx_arm64_mpimpichpython3.11.____cpythonscalarcomplex directly (without setup scripts)"
-[feature.build.tasks."debug-osx_arm64_mpimpichpython3.11.____cpythonscalarcomplex"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_arm64_mpimpichpython3.11.____cpythonscalarcomplex.yaml --target-platform osx-arm64"
-description = "Debug fenics-dolfinx-feedstock with variant osx_arm64_mpimpichpython3.11.____cpythonscalarcomplex directly (without setup scripts)"
-[feature.build.tasks."inspect-osx_arm64_mpimpichpython3.11.____cpythonscalarcomplex"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_arm64_mpimpichpython3.11.____cpythonscalarcomplex.yaml"
-description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_arm64_mpimpichpython3.11.____cpythonscalarcomplex"
-[feature.build.tasks."build-osx_arm64_mpimpichpython3.11.____cpythonscalarreal"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/osx_arm64_mpimpichpython3.11.____cpythonscalarreal.yaml --target-platform osx-arm64"
-description = "Build fenics-dolfinx-feedstock with variant osx_arm64_mpimpichpython3.11.____cpythonscalarreal directly (without setup scripts)"
-[feature.build.tasks."debug-osx_arm64_mpimpichpython3.11.____cpythonscalarreal"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_arm64_mpimpichpython3.11.____cpythonscalarreal.yaml --target-platform osx-arm64"
-description = "Debug fenics-dolfinx-feedstock with variant osx_arm64_mpimpichpython3.11.____cpythonscalarreal directly (without setup scripts)"
-[feature.build.tasks."inspect-osx_arm64_mpimpichpython3.11.____cpythonscalarreal"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_arm64_mpimpichpython3.11.____cpythonscalarreal.yaml"
-description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_arm64_mpimpichpython3.11.____cpythonscalarreal"
-[feature.build.tasks."build-osx_arm64_mpimpichpython3.12.____cpythonscalarcomplex"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/osx_arm64_mpimpichpython3.12.____cpythonscalarcomplex.yaml --target-platform osx-arm64"
-description = "Build fenics-dolfinx-feedstock with variant osx_arm64_mpimpichpython3.12.____cpythonscalarcomplex directly (without setup scripts)"
-[feature.build.tasks."debug-osx_arm64_mpimpichpython3.12.____cpythonscalarcomplex"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_arm64_mpimpichpython3.12.____cpythonscalarcomplex.yaml --target-platform osx-arm64"
-description = "Debug fenics-dolfinx-feedstock with variant osx_arm64_mpimpichpython3.12.____cpythonscalarcomplex directly (without setup scripts)"
-[feature.build.tasks."inspect-osx_arm64_mpimpichpython3.12.____cpythonscalarcomplex"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_arm64_mpimpichpython3.12.____cpythonscalarcomplex.yaml"
-description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_arm64_mpimpichpython3.12.____cpythonscalarcomplex"
-[feature.build.tasks."build-osx_arm64_mpimpichpython3.12.____cpythonscalarreal"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/osx_arm64_mpimpichpython3.12.____cpythonscalarreal.yaml --target-platform osx-arm64"
-description = "Build fenics-dolfinx-feedstock with variant osx_arm64_mpimpichpython3.12.____cpythonscalarreal directly (without setup scripts)"
-[feature.build.tasks."debug-osx_arm64_mpimpichpython3.12.____cpythonscalarreal"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_arm64_mpimpichpython3.12.____cpythonscalarreal.yaml --target-platform osx-arm64"
-description = "Debug fenics-dolfinx-feedstock with variant osx_arm64_mpimpichpython3.12.____cpythonscalarreal directly (without setup scripts)"
-[feature.build.tasks."inspect-osx_arm64_mpimpichpython3.12.____cpythonscalarreal"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_arm64_mpimpichpython3.12.____cpythonscalarreal.yaml"
-description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_arm64_mpimpichpython3.12.____cpythonscalarreal"
-[feature.build.tasks."build-osx_arm64_mpiopenmpipython3.11.____cpythonscalarcomplex"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/osx_arm64_mpiopenmpipython3.11.____cpythonscalarcomplex.yaml --target-platform osx-arm64"
-description = "Build fenics-dolfinx-feedstock with variant osx_arm64_mpiopenmpipython3.11.____cpythonscalarcomplex directly (without setup scripts)"
-[feature.build.tasks."debug-osx_arm64_mpiopenmpipython3.11.____cpythonscalarcomplex"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_arm64_mpiopenmpipython3.11.____cpythonscalarcomplex.yaml --target-platform osx-arm64"
-description = "Debug fenics-dolfinx-feedstock with variant osx_arm64_mpiopenmpipython3.11.____cpythonscalarcomplex directly (without setup scripts)"
-[feature.build.tasks."inspect-osx_arm64_mpiopenmpipython3.11.____cpythonscalarcomplex"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_arm64_mpiopenmpipython3.11.____cpythonscalarcomplex.yaml"
-description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_arm64_mpiopenmpipython3.11.____cpythonscalarcomplex"
-[feature.build.tasks."build-osx_arm64_mpiopenmpipython3.11.____cpythonscalarreal"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/osx_arm64_mpiopenmpipython3.11.____cpythonscalarreal.yaml --target-platform osx-arm64"
-description = "Build fenics-dolfinx-feedstock with variant osx_arm64_mpiopenmpipython3.11.____cpythonscalarreal directly (without setup scripts)"
-[feature.build.tasks."debug-osx_arm64_mpiopenmpipython3.11.____cpythonscalarreal"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_arm64_mpiopenmpipython3.11.____cpythonscalarreal.yaml --target-platform osx-arm64"
-description = "Debug fenics-dolfinx-feedstock with variant osx_arm64_mpiopenmpipython3.11.____cpythonscalarreal directly (without setup scripts)"
-[feature.build.tasks."inspect-osx_arm64_mpiopenmpipython3.11.____cpythonscalarreal"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_arm64_mpiopenmpipython3.11.____cpythonscalarreal.yaml"
-description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_arm64_mpiopenmpipython3.11.____cpythonscalarreal"
-[feature.build.tasks."build-osx_arm64_mpiopenmpipython3.12.____cpythonscalarcomplex"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/osx_arm64_mpiopenmpipython3.12.____cpythonscalarcomplex.yaml --target-platform osx-arm64"
-description = "Build fenics-dolfinx-feedstock with variant osx_arm64_mpiopenmpipython3.12.____cpythonscalarcomplex directly (without setup scripts)"
-[feature.build.tasks."debug-osx_arm64_mpiopenmpipython3.12.____cpythonscalarcomplex"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_arm64_mpiopenmpipython3.12.____cpythonscalarcomplex.yaml --target-platform osx-arm64"
-description = "Debug fenics-dolfinx-feedstock with variant osx_arm64_mpiopenmpipython3.12.____cpythonscalarcomplex directly (without setup scripts)"
-[feature.build.tasks."inspect-osx_arm64_mpiopenmpipython3.12.____cpythonscalarcomplex"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_arm64_mpiopenmpipython3.12.____cpythonscalarcomplex.yaml"
-description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_arm64_mpiopenmpipython3.12.____cpythonscalarcomplex"
-[feature.build.tasks."build-osx_arm64_mpiopenmpipython3.12.____cpythonscalarreal"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/osx_arm64_mpiopenmpipython3.12.____cpythonscalarreal.yaml --target-platform osx-arm64"
-description = "Build fenics-dolfinx-feedstock with variant osx_arm64_mpiopenmpipython3.12.____cpythonscalarreal directly (without setup scripts)"
-[feature.build.tasks."debug-osx_arm64_mpiopenmpipython3.12.____cpythonscalarreal"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_arm64_mpiopenmpipython3.12.____cpythonscalarreal.yaml --target-platform osx-arm64"
-description = "Debug fenics-dolfinx-feedstock with variant osx_arm64_mpiopenmpipython3.12.____cpythonscalarreal directly (without setup scripts)"
-[feature.build.tasks."inspect-osx_arm64_mpiopenmpipython3.12.____cpythonscalarreal"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_arm64_mpiopenmpipython3.12.____cpythonscalarreal.yaml"
-description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_arm64_mpiopenmpipython3.12.____cpythonscalarreal"
-[feature.build.tasks."build-win_64_python3.11.____cpython"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_python3.11.____cpython.yaml --target-platform win-64"
-description = "Build fenics-dolfinx-feedstock with variant win_64_python3.11.____cpython directly (without setup scripts)"
-[feature.build.tasks."debug-win_64_python3.11.____cpython"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_python3.11.____cpython.yaml --target-platform win-64"
-description = "Debug fenics-dolfinx-feedstock with variant win_64_python3.11.____cpython directly (without setup scripts)"
-[feature.build.tasks."inspect-win_64_python3.11.____cpython"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_python3.11.____cpython.yaml"
-description = "List contents of fenics-dolfinx-feedstock packages built for variant win_64_python3.11.____cpython"
-[feature.build.tasks."build-win_64_python3.12.____cpython"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_python3.12.____cpython.yaml --target-platform win-64"
-description = "Build fenics-dolfinx-feedstock with variant win_64_python3.12.____cpython directly (without setup scripts)"
-[feature.build.tasks."debug-win_64_python3.12.____cpython"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_python3.12.____cpython.yaml --target-platform win-64"
-description = "Debug fenics-dolfinx-feedstock with variant win_64_python3.12.____cpython directly (without setup scripts)"
-[feature.build.tasks."inspect-win_64_python3.12.____cpython"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_python3.12.____cpython.yaml"
-description = "List contents of fenics-dolfinx-feedstock packages built for variant win_64_python3.12.____cpython"
+[feature.build.tasks."build-linux_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex.yaml --target-platform linux-64"
+description = "Build fenics-dolfinx-feedstock with variant linux_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex.yaml --target-platform linux-64"
+description = "Debug fenics-dolfinx-feedstock with variant linux_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex"
+[feature.build.tasks."build-linux_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal.yaml --target-platform linux-64"
+description = "Build fenics-dolfinx-feedstock with variant linux_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal.yaml --target-platform linux-64"
+description = "Debug fenics-dolfinx-feedstock with variant linux_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal"
+[feature.build.tasks."build-linux_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex.yaml --target-platform linux-64"
+description = "Build fenics-dolfinx-feedstock with variant linux_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex.yaml --target-platform linux-64"
+description = "Debug fenics-dolfinx-feedstock with variant linux_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex"
+[feature.build.tasks."build-linux_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal.yaml --target-platform linux-64"
+description = "Build fenics-dolfinx-feedstock with variant linux_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal.yaml --target-platform linux-64"
+description = "Debug fenics-dolfinx-feedstock with variant linux_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal"
+[feature.build.tasks."build-linux_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex.yaml --target-platform linux-64"
+description = "Build fenics-dolfinx-feedstock with variant linux_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex.yaml --target-platform linux-64"
+description = "Debug fenics-dolfinx-feedstock with variant linux_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex"
+[feature.build.tasks."build-linux_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal.yaml --target-platform linux-64"
+description = "Build fenics-dolfinx-feedstock with variant linux_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal.yaml --target-platform linux-64"
+description = "Debug fenics-dolfinx-feedstock with variant linux_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal"
+[feature.build.tasks."build-linux_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex.yaml --target-platform linux-64"
+description = "Build fenics-dolfinx-feedstock with variant linux_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex.yaml --target-platform linux-64"
+description = "Debug fenics-dolfinx-feedstock with variant linux_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex"
+[feature.build.tasks."build-linux_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal.yaml --target-platform linux-64"
+description = "Build fenics-dolfinx-feedstock with variant linux_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal.yaml --target-platform linux-64"
+description = "Debug fenics-dolfinx-feedstock with variant linux_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal"
+[feature.build.tasks."build-linux_64_hdf52mpimpichpython3.11.____cpythonscalarcomplex"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_hdf52mpimpichpython3.11.____cpythonscalarcomplex.yaml --target-platform linux-64"
+description = "Build fenics-dolfinx-feedstock with variant linux_64_hdf52mpimpichpython3.11.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_hdf52mpimpichpython3.11.____cpythonscalarcomplex"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_hdf52mpimpichpython3.11.____cpythonscalarcomplex.yaml --target-platform linux-64"
+description = "Debug fenics-dolfinx-feedstock with variant linux_64_hdf52mpimpichpython3.11.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_hdf52mpimpichpython3.11.____cpythonscalarcomplex"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_hdf52mpimpichpython3.11.____cpythonscalarcomplex.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_64_hdf52mpimpichpython3.11.____cpythonscalarcomplex"
+[feature.build.tasks."build-linux_64_hdf52mpimpichpython3.11.____cpythonscalarreal"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_hdf52mpimpichpython3.11.____cpythonscalarreal.yaml --target-platform linux-64"
+description = "Build fenics-dolfinx-feedstock with variant linux_64_hdf52mpimpichpython3.11.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_hdf52mpimpichpython3.11.____cpythonscalarreal"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_hdf52mpimpichpython3.11.____cpythonscalarreal.yaml --target-platform linux-64"
+description = "Debug fenics-dolfinx-feedstock with variant linux_64_hdf52mpimpichpython3.11.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_hdf52mpimpichpython3.11.____cpythonscalarreal"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_hdf52mpimpichpython3.11.____cpythonscalarreal.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_64_hdf52mpimpichpython3.11.____cpythonscalarreal"
+[feature.build.tasks."build-linux_64_hdf52mpimpichpython3.12.____cpythonscalarcomplex"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_hdf52mpimpichpython3.12.____cpythonscalarcomplex.yaml --target-platform linux-64"
+description = "Build fenics-dolfinx-feedstock with variant linux_64_hdf52mpimpichpython3.12.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_hdf52mpimpichpython3.12.____cpythonscalarcomplex"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_hdf52mpimpichpython3.12.____cpythonscalarcomplex.yaml --target-platform linux-64"
+description = "Debug fenics-dolfinx-feedstock with variant linux_64_hdf52mpimpichpython3.12.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_hdf52mpimpichpython3.12.____cpythonscalarcomplex"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_hdf52mpimpichpython3.12.____cpythonscalarcomplex.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_64_hdf52mpimpichpython3.12.____cpythonscalarcomplex"
+[feature.build.tasks."build-linux_64_hdf52mpimpichpython3.12.____cpythonscalarreal"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_hdf52mpimpichpython3.12.____cpythonscalarreal.yaml --target-platform linux-64"
+description = "Build fenics-dolfinx-feedstock with variant linux_64_hdf52mpimpichpython3.12.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_hdf52mpimpichpython3.12.____cpythonscalarreal"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_hdf52mpimpichpython3.12.____cpythonscalarreal.yaml --target-platform linux-64"
+description = "Debug fenics-dolfinx-feedstock with variant linux_64_hdf52mpimpichpython3.12.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_hdf52mpimpichpython3.12.____cpythonscalarreal"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_hdf52mpimpichpython3.12.____cpythonscalarreal.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_64_hdf52mpimpichpython3.12.____cpythonscalarreal"
+[feature.build.tasks."build-linux_64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex.yaml --target-platform linux-64"
+description = "Build fenics-dolfinx-feedstock with variant linux_64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex.yaml --target-platform linux-64"
+description = "Debug fenics-dolfinx-feedstock with variant linux_64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex"
+[feature.build.tasks."build-linux_64_hdf52mpiopenmpipython3.11.____cpythonscalarreal"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_hdf52mpiopenmpipython3.11.____cpythonscalarreal.yaml --target-platform linux-64"
+description = "Build fenics-dolfinx-feedstock with variant linux_64_hdf52mpiopenmpipython3.11.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_hdf52mpiopenmpipython3.11.____cpythonscalarreal"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_hdf52mpiopenmpipython3.11.____cpythonscalarreal.yaml --target-platform linux-64"
+description = "Debug fenics-dolfinx-feedstock with variant linux_64_hdf52mpiopenmpipython3.11.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_hdf52mpiopenmpipython3.11.____cpythonscalarreal"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_hdf52mpiopenmpipython3.11.____cpythonscalarreal.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_64_hdf52mpiopenmpipython3.11.____cpythonscalarreal"
+[feature.build.tasks."build-linux_64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex.yaml --target-platform linux-64"
+description = "Build fenics-dolfinx-feedstock with variant linux_64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex.yaml --target-platform linux-64"
+description = "Debug fenics-dolfinx-feedstock with variant linux_64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex"
+[feature.build.tasks."build-linux_64_hdf52mpiopenmpipython3.12.____cpythonscalarreal"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_hdf52mpiopenmpipython3.12.____cpythonscalarreal.yaml --target-platform linux-64"
+description = "Build fenics-dolfinx-feedstock with variant linux_64_hdf52mpiopenmpipython3.12.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_hdf52mpiopenmpipython3.12.____cpythonscalarreal"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_hdf52mpiopenmpipython3.12.____cpythonscalarreal.yaml --target-platform linux-64"
+description = "Debug fenics-dolfinx-feedstock with variant linux_64_hdf52mpiopenmpipython3.12.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_hdf52mpiopenmpipython3.12.____cpythonscalarreal"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_hdf52mpiopenmpipython3.12.____cpythonscalarreal.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_64_hdf52mpiopenmpipython3.12.____cpythonscalarreal"
+[feature.build.tasks."build-linux_aarch64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex.yaml --target-platform linux-aarch64"
+description = "Build fenics-dolfinx-feedstock with variant linux_aarch64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."debug-linux_aarch64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex.yaml --target-platform linux-aarch64"
+description = "Debug fenics-dolfinx-feedstock with variant linux_aarch64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_aarch64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_aarch64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex"
+[feature.build.tasks."build-linux_aarch64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal.yaml --target-platform linux-aarch64"
+description = "Build fenics-dolfinx-feedstock with variant linux_aarch64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."debug-linux_aarch64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal.yaml --target-platform linux-aarch64"
+description = "Debug fenics-dolfinx-feedstock with variant linux_aarch64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_aarch64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_aarch64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal"
+[feature.build.tasks."build-linux_aarch64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex.yaml --target-platform linux-aarch64"
+description = "Build fenics-dolfinx-feedstock with variant linux_aarch64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."debug-linux_aarch64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex.yaml --target-platform linux-aarch64"
+description = "Debug fenics-dolfinx-feedstock with variant linux_aarch64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_aarch64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_aarch64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex"
+[feature.build.tasks."build-linux_aarch64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal.yaml --target-platform linux-aarch64"
+description = "Build fenics-dolfinx-feedstock with variant linux_aarch64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."debug-linux_aarch64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal.yaml --target-platform linux-aarch64"
+description = "Debug fenics-dolfinx-feedstock with variant linux_aarch64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_aarch64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_aarch64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal"
+[feature.build.tasks."build-linux_aarch64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex.yaml --target-platform linux-aarch64"
+description = "Build fenics-dolfinx-feedstock with variant linux_aarch64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."debug-linux_aarch64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex.yaml --target-platform linux-aarch64"
+description = "Debug fenics-dolfinx-feedstock with variant linux_aarch64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_aarch64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_aarch64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex"
+[feature.build.tasks."build-linux_aarch64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal.yaml --target-platform linux-aarch64"
+description = "Build fenics-dolfinx-feedstock with variant linux_aarch64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."debug-linux_aarch64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal.yaml --target-platform linux-aarch64"
+description = "Debug fenics-dolfinx-feedstock with variant linux_aarch64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_aarch64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_aarch64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal"
+[feature.build.tasks."build-linux_aarch64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex.yaml --target-platform linux-aarch64"
+description = "Build fenics-dolfinx-feedstock with variant linux_aarch64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."debug-linux_aarch64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex.yaml --target-platform linux-aarch64"
+description = "Debug fenics-dolfinx-feedstock with variant linux_aarch64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_aarch64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_aarch64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex"
+[feature.build.tasks."build-linux_aarch64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal.yaml --target-platform linux-aarch64"
+description = "Build fenics-dolfinx-feedstock with variant linux_aarch64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."debug-linux_aarch64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal.yaml --target-platform linux-aarch64"
+description = "Debug fenics-dolfinx-feedstock with variant linux_aarch64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_aarch64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_aarch64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal"
+[feature.build.tasks."build-linux_aarch64_hdf52mpimpichpython3.11.____cpythonscalarcomplex"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_hdf52mpimpichpython3.11.____cpythonscalarcomplex.yaml --target-platform linux-aarch64"
+description = "Build fenics-dolfinx-feedstock with variant linux_aarch64_hdf52mpimpichpython3.11.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."debug-linux_aarch64_hdf52mpimpichpython3.11.____cpythonscalarcomplex"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_hdf52mpimpichpython3.11.____cpythonscalarcomplex.yaml --target-platform linux-aarch64"
+description = "Debug fenics-dolfinx-feedstock with variant linux_aarch64_hdf52mpimpichpython3.11.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_aarch64_hdf52mpimpichpython3.11.____cpythonscalarcomplex"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_hdf52mpimpichpython3.11.____cpythonscalarcomplex.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_aarch64_hdf52mpimpichpython3.11.____cpythonscalarcomplex"
+[feature.build.tasks."build-linux_aarch64_hdf52mpimpichpython3.11.____cpythonscalarreal"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_hdf52mpimpichpython3.11.____cpythonscalarreal.yaml --target-platform linux-aarch64"
+description = "Build fenics-dolfinx-feedstock with variant linux_aarch64_hdf52mpimpichpython3.11.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."debug-linux_aarch64_hdf52mpimpichpython3.11.____cpythonscalarreal"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_hdf52mpimpichpython3.11.____cpythonscalarreal.yaml --target-platform linux-aarch64"
+description = "Debug fenics-dolfinx-feedstock with variant linux_aarch64_hdf52mpimpichpython3.11.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_aarch64_hdf52mpimpichpython3.11.____cpythonscalarreal"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_hdf52mpimpichpython3.11.____cpythonscalarreal.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_aarch64_hdf52mpimpichpython3.11.____cpythonscalarreal"
+[feature.build.tasks."build-linux_aarch64_hdf52mpimpichpython3.12.____cpythonscalarcomplex"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_hdf52mpimpichpython3.12.____cpythonscalarcomplex.yaml --target-platform linux-aarch64"
+description = "Build fenics-dolfinx-feedstock with variant linux_aarch64_hdf52mpimpichpython3.12.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."debug-linux_aarch64_hdf52mpimpichpython3.12.____cpythonscalarcomplex"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_hdf52mpimpichpython3.12.____cpythonscalarcomplex.yaml --target-platform linux-aarch64"
+description = "Debug fenics-dolfinx-feedstock with variant linux_aarch64_hdf52mpimpichpython3.12.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_aarch64_hdf52mpimpichpython3.12.____cpythonscalarcomplex"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_hdf52mpimpichpython3.12.____cpythonscalarcomplex.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_aarch64_hdf52mpimpichpython3.12.____cpythonscalarcomplex"
+[feature.build.tasks."build-linux_aarch64_hdf52mpimpichpython3.12.____cpythonscalarreal"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_hdf52mpimpichpython3.12.____cpythonscalarreal.yaml --target-platform linux-aarch64"
+description = "Build fenics-dolfinx-feedstock with variant linux_aarch64_hdf52mpimpichpython3.12.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."debug-linux_aarch64_hdf52mpimpichpython3.12.____cpythonscalarreal"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_hdf52mpimpichpython3.12.____cpythonscalarreal.yaml --target-platform linux-aarch64"
+description = "Debug fenics-dolfinx-feedstock with variant linux_aarch64_hdf52mpimpichpython3.12.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_aarch64_hdf52mpimpichpython3.12.____cpythonscalarreal"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_hdf52mpimpichpython3.12.____cpythonscalarreal.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_aarch64_hdf52mpimpichpython3.12.____cpythonscalarreal"
+[feature.build.tasks."build-linux_aarch64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex.yaml --target-platform linux-aarch64"
+description = "Build fenics-dolfinx-feedstock with variant linux_aarch64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."debug-linux_aarch64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex.yaml --target-platform linux-aarch64"
+description = "Debug fenics-dolfinx-feedstock with variant linux_aarch64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_aarch64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_aarch64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex"
+[feature.build.tasks."build-linux_aarch64_hdf52mpiopenmpipython3.11.____cpythonscalarreal"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_hdf52mpiopenmpipython3.11.____cpythonscalarreal.yaml --target-platform linux-aarch64"
+description = "Build fenics-dolfinx-feedstock with variant linux_aarch64_hdf52mpiopenmpipython3.11.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."debug-linux_aarch64_hdf52mpiopenmpipython3.11.____cpythonscalarreal"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_hdf52mpiopenmpipython3.11.____cpythonscalarreal.yaml --target-platform linux-aarch64"
+description = "Debug fenics-dolfinx-feedstock with variant linux_aarch64_hdf52mpiopenmpipython3.11.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_aarch64_hdf52mpiopenmpipython3.11.____cpythonscalarreal"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_hdf52mpiopenmpipython3.11.____cpythonscalarreal.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_aarch64_hdf52mpiopenmpipython3.11.____cpythonscalarreal"
+[feature.build.tasks."build-linux_aarch64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex.yaml --target-platform linux-aarch64"
+description = "Build fenics-dolfinx-feedstock with variant linux_aarch64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."debug-linux_aarch64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex.yaml --target-platform linux-aarch64"
+description = "Debug fenics-dolfinx-feedstock with variant linux_aarch64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_aarch64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_aarch64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex"
+[feature.build.tasks."build-linux_aarch64_hdf52mpiopenmpipython3.12.____cpythonscalarreal"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_hdf52mpiopenmpipython3.12.____cpythonscalarreal.yaml --target-platform linux-aarch64"
+description = "Build fenics-dolfinx-feedstock with variant linux_aarch64_hdf52mpiopenmpipython3.12.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."debug-linux_aarch64_hdf52mpiopenmpipython3.12.____cpythonscalarreal"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_hdf52mpiopenmpipython3.12.____cpythonscalarreal.yaml --target-platform linux-aarch64"
+description = "Debug fenics-dolfinx-feedstock with variant linux_aarch64_hdf52mpiopenmpipython3.12.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_aarch64_hdf52mpiopenmpipython3.12.____cpythonscalarreal"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_hdf52mpiopenmpipython3.12.____cpythonscalarreal.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant linux_aarch64_hdf52mpiopenmpipython3.12.____cpythonscalarreal"
+[feature.build.tasks."build-osx_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex.yaml --target-platform osx-64"
+description = "Build fenics-dolfinx-feedstock with variant osx_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."debug-osx_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex.yaml --target-platform osx-64"
+description = "Debug fenics-dolfinx-feedstock with variant osx_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex"
+[feature.build.tasks."build-osx_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal.yaml --target-platform osx-64"
+description = "Build fenics-dolfinx-feedstock with variant osx_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."debug-osx_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal.yaml --target-platform osx-64"
+description = "Debug fenics-dolfinx-feedstock with variant osx_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal"
+[feature.build.tasks."build-osx_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex.yaml --target-platform osx-64"
+description = "Build fenics-dolfinx-feedstock with variant osx_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."debug-osx_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex.yaml --target-platform osx-64"
+description = "Debug fenics-dolfinx-feedstock with variant osx_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex"
+[feature.build.tasks."build-osx_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal.yaml --target-platform osx-64"
+description = "Build fenics-dolfinx-feedstock with variant osx_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."debug-osx_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal.yaml --target-platform osx-64"
+description = "Debug fenics-dolfinx-feedstock with variant osx_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal"
+[feature.build.tasks."build-osx_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex.yaml --target-platform osx-64"
+description = "Build fenics-dolfinx-feedstock with variant osx_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."debug-osx_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex.yaml --target-platform osx-64"
+description = "Debug fenics-dolfinx-feedstock with variant osx_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex"
+[feature.build.tasks."build-osx_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal.yaml --target-platform osx-64"
+description = "Build fenics-dolfinx-feedstock with variant osx_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."debug-osx_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal.yaml --target-platform osx-64"
+description = "Debug fenics-dolfinx-feedstock with variant osx_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal"
+[feature.build.tasks."build-osx_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex.yaml --target-platform osx-64"
+description = "Build fenics-dolfinx-feedstock with variant osx_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."debug-osx_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex.yaml --target-platform osx-64"
+description = "Debug fenics-dolfinx-feedstock with variant osx_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex"
+[feature.build.tasks."build-osx_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal.yaml --target-platform osx-64"
+description = "Build fenics-dolfinx-feedstock with variant osx_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."debug-osx_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal.yaml --target-platform osx-64"
+description = "Debug fenics-dolfinx-feedstock with variant osx_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal"
+[feature.build.tasks."build-osx_64_hdf52mpimpichpython3.11.____cpythonscalarcomplex"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_hdf52mpimpichpython3.11.____cpythonscalarcomplex.yaml --target-platform osx-64"
+description = "Build fenics-dolfinx-feedstock with variant osx_64_hdf52mpimpichpython3.11.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."debug-osx_64_hdf52mpimpichpython3.11.____cpythonscalarcomplex"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_64_hdf52mpimpichpython3.11.____cpythonscalarcomplex.yaml --target-platform osx-64"
+description = "Debug fenics-dolfinx-feedstock with variant osx_64_hdf52mpimpichpython3.11.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_64_hdf52mpimpichpython3.11.____cpythonscalarcomplex"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_64_hdf52mpimpichpython3.11.____cpythonscalarcomplex.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_64_hdf52mpimpichpython3.11.____cpythonscalarcomplex"
+[feature.build.tasks."build-osx_64_hdf52mpimpichpython3.11.____cpythonscalarreal"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_hdf52mpimpichpython3.11.____cpythonscalarreal.yaml --target-platform osx-64"
+description = "Build fenics-dolfinx-feedstock with variant osx_64_hdf52mpimpichpython3.11.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."debug-osx_64_hdf52mpimpichpython3.11.____cpythonscalarreal"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_64_hdf52mpimpichpython3.11.____cpythonscalarreal.yaml --target-platform osx-64"
+description = "Debug fenics-dolfinx-feedstock with variant osx_64_hdf52mpimpichpython3.11.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_64_hdf52mpimpichpython3.11.____cpythonscalarreal"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_64_hdf52mpimpichpython3.11.____cpythonscalarreal.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_64_hdf52mpimpichpython3.11.____cpythonscalarreal"
+[feature.build.tasks."build-osx_64_hdf52mpimpichpython3.12.____cpythonscalarcomplex"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_hdf52mpimpichpython3.12.____cpythonscalarcomplex.yaml --target-platform osx-64"
+description = "Build fenics-dolfinx-feedstock with variant osx_64_hdf52mpimpichpython3.12.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."debug-osx_64_hdf52mpimpichpython3.12.____cpythonscalarcomplex"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_64_hdf52mpimpichpython3.12.____cpythonscalarcomplex.yaml --target-platform osx-64"
+description = "Debug fenics-dolfinx-feedstock with variant osx_64_hdf52mpimpichpython3.12.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_64_hdf52mpimpichpython3.12.____cpythonscalarcomplex"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_64_hdf52mpimpichpython3.12.____cpythonscalarcomplex.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_64_hdf52mpimpichpython3.12.____cpythonscalarcomplex"
+[feature.build.tasks."build-osx_64_hdf52mpimpichpython3.12.____cpythonscalarreal"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_hdf52mpimpichpython3.12.____cpythonscalarreal.yaml --target-platform osx-64"
+description = "Build fenics-dolfinx-feedstock with variant osx_64_hdf52mpimpichpython3.12.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."debug-osx_64_hdf52mpimpichpython3.12.____cpythonscalarreal"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_64_hdf52mpimpichpython3.12.____cpythonscalarreal.yaml --target-platform osx-64"
+description = "Debug fenics-dolfinx-feedstock with variant osx_64_hdf52mpimpichpython3.12.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_64_hdf52mpimpichpython3.12.____cpythonscalarreal"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_64_hdf52mpimpichpython3.12.____cpythonscalarreal.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_64_hdf52mpimpichpython3.12.____cpythonscalarreal"
+[feature.build.tasks."build-osx_64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex.yaml --target-platform osx-64"
+description = "Build fenics-dolfinx-feedstock with variant osx_64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."debug-osx_64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex.yaml --target-platform osx-64"
+description = "Debug fenics-dolfinx-feedstock with variant osx_64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex"
+[feature.build.tasks."build-osx_64_hdf52mpiopenmpipython3.11.____cpythonscalarreal"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_hdf52mpiopenmpipython3.11.____cpythonscalarreal.yaml --target-platform osx-64"
+description = "Build fenics-dolfinx-feedstock with variant osx_64_hdf52mpiopenmpipython3.11.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."debug-osx_64_hdf52mpiopenmpipython3.11.____cpythonscalarreal"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_64_hdf52mpiopenmpipython3.11.____cpythonscalarreal.yaml --target-platform osx-64"
+description = "Debug fenics-dolfinx-feedstock with variant osx_64_hdf52mpiopenmpipython3.11.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_64_hdf52mpiopenmpipython3.11.____cpythonscalarreal"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_64_hdf52mpiopenmpipython3.11.____cpythonscalarreal.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_64_hdf52mpiopenmpipython3.11.____cpythonscalarreal"
+[feature.build.tasks."build-osx_64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex.yaml --target-platform osx-64"
+description = "Build fenics-dolfinx-feedstock with variant osx_64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."debug-osx_64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex.yaml --target-platform osx-64"
+description = "Debug fenics-dolfinx-feedstock with variant osx_64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex"
+[feature.build.tasks."build-osx_64_hdf52mpiopenmpipython3.12.____cpythonscalarreal"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_hdf52mpiopenmpipython3.12.____cpythonscalarreal.yaml --target-platform osx-64"
+description = "Build fenics-dolfinx-feedstock with variant osx_64_hdf52mpiopenmpipython3.12.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."debug-osx_64_hdf52mpiopenmpipython3.12.____cpythonscalarreal"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_64_hdf52mpiopenmpipython3.12.____cpythonscalarreal.yaml --target-platform osx-64"
+description = "Debug fenics-dolfinx-feedstock with variant osx_64_hdf52mpiopenmpipython3.12.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_64_hdf52mpiopenmpipython3.12.____cpythonscalarreal"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_64_hdf52mpiopenmpipython3.12.____cpythonscalarreal.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_64_hdf52mpiopenmpipython3.12.____cpythonscalarreal"
+[feature.build.tasks."build-osx_arm64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_arm64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex.yaml --target-platform osx-arm64"
+description = "Build fenics-dolfinx-feedstock with variant osx_arm64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."debug-osx_arm64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_arm64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex.yaml --target-platform osx-arm64"
+description = "Debug fenics-dolfinx-feedstock with variant osx_arm64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_arm64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_arm64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_arm64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex"
+[feature.build.tasks."build-osx_arm64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_arm64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal.yaml --target-platform osx-arm64"
+description = "Build fenics-dolfinx-feedstock with variant osx_arm64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."debug-osx_arm64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_arm64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal.yaml --target-platform osx-arm64"
+description = "Debug fenics-dolfinx-feedstock with variant osx_arm64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_arm64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_arm64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_arm64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal"
+[feature.build.tasks."build-osx_arm64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_arm64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex.yaml --target-platform osx-arm64"
+description = "Build fenics-dolfinx-feedstock with variant osx_arm64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."debug-osx_arm64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_arm64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex.yaml --target-platform osx-arm64"
+description = "Debug fenics-dolfinx-feedstock with variant osx_arm64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_arm64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_arm64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_arm64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex"
+[feature.build.tasks."build-osx_arm64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_arm64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal.yaml --target-platform osx-arm64"
+description = "Build fenics-dolfinx-feedstock with variant osx_arm64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."debug-osx_arm64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_arm64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal.yaml --target-platform osx-arm64"
+description = "Debug fenics-dolfinx-feedstock with variant osx_arm64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_arm64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_arm64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_arm64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal"
+[feature.build.tasks."build-osx_arm64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_arm64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex.yaml --target-platform osx-arm64"
+description = "Build fenics-dolfinx-feedstock with variant osx_arm64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."debug-osx_arm64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_arm64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex.yaml --target-platform osx-arm64"
+description = "Debug fenics-dolfinx-feedstock with variant osx_arm64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_arm64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_arm64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_arm64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex"
+[feature.build.tasks."build-osx_arm64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_arm64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal.yaml --target-platform osx-arm64"
+description = "Build fenics-dolfinx-feedstock with variant osx_arm64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."debug-osx_arm64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_arm64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal.yaml --target-platform osx-arm64"
+description = "Debug fenics-dolfinx-feedstock with variant osx_arm64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_arm64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_arm64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_arm64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal"
+[feature.build.tasks."build-osx_arm64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_arm64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex.yaml --target-platform osx-arm64"
+description = "Build fenics-dolfinx-feedstock with variant osx_arm64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."debug-osx_arm64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_arm64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex.yaml --target-platform osx-arm64"
+description = "Debug fenics-dolfinx-feedstock with variant osx_arm64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_arm64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_arm64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_arm64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex"
+[feature.build.tasks."build-osx_arm64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_arm64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal.yaml --target-platform osx-arm64"
+description = "Build fenics-dolfinx-feedstock with variant osx_arm64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."debug-osx_arm64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_arm64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal.yaml --target-platform osx-arm64"
+description = "Debug fenics-dolfinx-feedstock with variant osx_arm64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_arm64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_arm64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_arm64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal"
+[feature.build.tasks."build-osx_arm64_hdf52mpimpichpython3.11.____cpythonscalarcomplex"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_arm64_hdf52mpimpichpython3.11.____cpythonscalarcomplex.yaml --target-platform osx-arm64"
+description = "Build fenics-dolfinx-feedstock with variant osx_arm64_hdf52mpimpichpython3.11.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."debug-osx_arm64_hdf52mpimpichpython3.11.____cpythonscalarcomplex"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_arm64_hdf52mpimpichpython3.11.____cpythonscalarcomplex.yaml --target-platform osx-arm64"
+description = "Debug fenics-dolfinx-feedstock with variant osx_arm64_hdf52mpimpichpython3.11.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_arm64_hdf52mpimpichpython3.11.____cpythonscalarcomplex"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_arm64_hdf52mpimpichpython3.11.____cpythonscalarcomplex.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_arm64_hdf52mpimpichpython3.11.____cpythonscalarcomplex"
+[feature.build.tasks."build-osx_arm64_hdf52mpimpichpython3.11.____cpythonscalarreal"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_arm64_hdf52mpimpichpython3.11.____cpythonscalarreal.yaml --target-platform osx-arm64"
+description = "Build fenics-dolfinx-feedstock with variant osx_arm64_hdf52mpimpichpython3.11.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."debug-osx_arm64_hdf52mpimpichpython3.11.____cpythonscalarreal"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_arm64_hdf52mpimpichpython3.11.____cpythonscalarreal.yaml --target-platform osx-arm64"
+description = "Debug fenics-dolfinx-feedstock with variant osx_arm64_hdf52mpimpichpython3.11.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_arm64_hdf52mpimpichpython3.11.____cpythonscalarreal"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_arm64_hdf52mpimpichpython3.11.____cpythonscalarreal.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_arm64_hdf52mpimpichpython3.11.____cpythonscalarreal"
+[feature.build.tasks."build-osx_arm64_hdf52mpimpichpython3.12.____cpythonscalarcomplex"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_arm64_hdf52mpimpichpython3.12.____cpythonscalarcomplex.yaml --target-platform osx-arm64"
+description = "Build fenics-dolfinx-feedstock with variant osx_arm64_hdf52mpimpichpython3.12.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."debug-osx_arm64_hdf52mpimpichpython3.12.____cpythonscalarcomplex"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_arm64_hdf52mpimpichpython3.12.____cpythonscalarcomplex.yaml --target-platform osx-arm64"
+description = "Debug fenics-dolfinx-feedstock with variant osx_arm64_hdf52mpimpichpython3.12.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_arm64_hdf52mpimpichpython3.12.____cpythonscalarcomplex"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_arm64_hdf52mpimpichpython3.12.____cpythonscalarcomplex.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_arm64_hdf52mpimpichpython3.12.____cpythonscalarcomplex"
+[feature.build.tasks."build-osx_arm64_hdf52mpimpichpython3.12.____cpythonscalarreal"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_arm64_hdf52mpimpichpython3.12.____cpythonscalarreal.yaml --target-platform osx-arm64"
+description = "Build fenics-dolfinx-feedstock with variant osx_arm64_hdf52mpimpichpython3.12.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."debug-osx_arm64_hdf52mpimpichpython3.12.____cpythonscalarreal"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_arm64_hdf52mpimpichpython3.12.____cpythonscalarreal.yaml --target-platform osx-arm64"
+description = "Debug fenics-dolfinx-feedstock with variant osx_arm64_hdf52mpimpichpython3.12.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_arm64_hdf52mpimpichpython3.12.____cpythonscalarreal"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_arm64_hdf52mpimpichpython3.12.____cpythonscalarreal.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_arm64_hdf52mpimpichpython3.12.____cpythonscalarreal"
+[feature.build.tasks."build-osx_arm64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_arm64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex.yaml --target-platform osx-arm64"
+description = "Build fenics-dolfinx-feedstock with variant osx_arm64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."debug-osx_arm64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_arm64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex.yaml --target-platform osx-arm64"
+description = "Debug fenics-dolfinx-feedstock with variant osx_arm64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_arm64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_arm64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_arm64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex"
+[feature.build.tasks."build-osx_arm64_hdf52mpiopenmpipython3.11.____cpythonscalarreal"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_arm64_hdf52mpiopenmpipython3.11.____cpythonscalarreal.yaml --target-platform osx-arm64"
+description = "Build fenics-dolfinx-feedstock with variant osx_arm64_hdf52mpiopenmpipython3.11.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."debug-osx_arm64_hdf52mpiopenmpipython3.11.____cpythonscalarreal"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_arm64_hdf52mpiopenmpipython3.11.____cpythonscalarreal.yaml --target-platform osx-arm64"
+description = "Debug fenics-dolfinx-feedstock with variant osx_arm64_hdf52mpiopenmpipython3.11.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_arm64_hdf52mpiopenmpipython3.11.____cpythonscalarreal"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_arm64_hdf52mpiopenmpipython3.11.____cpythonscalarreal.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_arm64_hdf52mpiopenmpipython3.11.____cpythonscalarreal"
+[feature.build.tasks."build-osx_arm64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_arm64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex.yaml --target-platform osx-arm64"
+description = "Build fenics-dolfinx-feedstock with variant osx_arm64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."debug-osx_arm64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_arm64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex.yaml --target-platform osx-arm64"
+description = "Debug fenics-dolfinx-feedstock with variant osx_arm64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_arm64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_arm64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_arm64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex"
+[feature.build.tasks."build-osx_arm64_hdf52mpiopenmpipython3.12.____cpythonscalarreal"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_arm64_hdf52mpiopenmpipython3.12.____cpythonscalarreal.yaml --target-platform osx-arm64"
+description = "Build fenics-dolfinx-feedstock with variant osx_arm64_hdf52mpiopenmpipython3.12.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."debug-osx_arm64_hdf52mpiopenmpipython3.12.____cpythonscalarreal"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_arm64_hdf52mpiopenmpipython3.12.____cpythonscalarreal.yaml --target-platform osx-arm64"
+description = "Debug fenics-dolfinx-feedstock with variant osx_arm64_hdf52mpiopenmpipython3.12.____cpythonscalarreal directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_arm64_hdf52mpiopenmpipython3.12.____cpythonscalarreal"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_arm64_hdf52mpiopenmpipython3.12.____cpythonscalarreal.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant osx_arm64_hdf52mpiopenmpipython3.12.____cpythonscalarreal"
+[feature.build.tasks."build-win_64_hdf51.14.6python3.11.____cpython"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_hdf51.14.6python3.11.____cpython.yaml --target-platform win-64"
+description = "Build fenics-dolfinx-feedstock with variant win_64_hdf51.14.6python3.11.____cpython directly (without setup scripts)"
+[feature.build.tasks."debug-win_64_hdf51.14.6python3.11.____cpython"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_hdf51.14.6python3.11.____cpython.yaml --target-platform win-64"
+description = "Debug fenics-dolfinx-feedstock with variant win_64_hdf51.14.6python3.11.____cpython directly (without setup scripts)"
+[feature.build.tasks."inspect-win_64_hdf51.14.6python3.11.____cpython"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_hdf51.14.6python3.11.____cpython.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant win_64_hdf51.14.6python3.11.____cpython"
+[feature.build.tasks."build-win_64_hdf51.14.6python3.12.____cpython"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_hdf51.14.6python3.12.____cpython.yaml --target-platform win-64"
+description = "Build fenics-dolfinx-feedstock with variant win_64_hdf51.14.6python3.12.____cpython directly (without setup scripts)"
+[feature.build.tasks."debug-win_64_hdf51.14.6python3.12.____cpython"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_hdf51.14.6python3.12.____cpython.yaml --target-platform win-64"
+description = "Debug fenics-dolfinx-feedstock with variant win_64_hdf51.14.6python3.12.____cpython directly (without setup scripts)"
+[feature.build.tasks."inspect-win_64_hdf51.14.6python3.12.____cpython"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_hdf51.14.6python3.12.____cpython.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant win_64_hdf51.14.6python3.12.____cpython"
+[feature.build.tasks."build-win_64_hdf52python3.11.____cpython"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_hdf52python3.11.____cpython.yaml --target-platform win-64"
+description = "Build fenics-dolfinx-feedstock with variant win_64_hdf52python3.11.____cpython directly (without setup scripts)"
+[feature.build.tasks."debug-win_64_hdf52python3.11.____cpython"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_hdf52python3.11.____cpython.yaml --target-platform win-64"
+description = "Debug fenics-dolfinx-feedstock with variant win_64_hdf52python3.11.____cpython directly (without setup scripts)"
+[feature.build.tasks."inspect-win_64_hdf52python3.11.____cpython"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_hdf52python3.11.____cpython.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant win_64_hdf52python3.11.____cpython"
+[feature.build.tasks."build-win_64_hdf52python3.12.____cpython"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_hdf52python3.12.____cpython.yaml --target-platform win-64"
+description = "Build fenics-dolfinx-feedstock with variant win_64_hdf52python3.12.____cpython directly (without setup scripts)"
+[feature.build.tasks."debug-win_64_hdf52python3.12.____cpython"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_hdf52python3.12.____cpython.yaml --target-platform win-64"
+description = "Debug fenics-dolfinx-feedstock with variant win_64_hdf52python3.12.____cpython directly (without setup scripts)"
+[feature.build.tasks."inspect-win_64_hdf52python3.12.____cpython"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_hdf52python3.12.____cpython.yaml"
+description = "List contents of fenics-dolfinx-feedstock packages built for variant win_64_hdf52python3.12.____cpython"
 
 [environments]
 build = ["build"]
