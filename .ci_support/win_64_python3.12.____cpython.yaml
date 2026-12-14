@@ -25,9 +25,9 @@ libboost_devel:
 liblzma_devel:
 - '5'
 libptscotch:
-- 7.0.11
+- 7.0.18
 libscotch:
-- 7.0.11
+- 7.0.18
 mpi:
 - impi
 mpich:
