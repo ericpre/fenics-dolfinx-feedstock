@@ -8,8 +8,8 @@ jobs:
     vmImage: $(vm_image)
   strategy:
     matrix:
-      osx_64_mpimpichpython3.11.____cpythonscalarcomplex:
-        CONFIG: osx_64_mpimpichpython3.11.____cpythonscalarcomplex
+      osx_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex:
+        CONFIG: osx_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex
         UPLOAD_PACKAGES: 'True'
         build_workspace_dir: ~/miniforge3/conda-bld
         free_disk_space: skip
@@ -18,8 +18,8 @@ jobs:
         store_build_artifacts: false
         tools_install_dir: ~/miniforge3
         vm_image: macOS-15
-      osx_64_mpimpichpython3.11.____cpythonscalarreal:
-        CONFIG: osx_64_mpimpichpython3.11.____cpythonscalarreal
+      osx_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal:
+        CONFIG: osx_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal
         UPLOAD_PACKAGES: 'True'
         build_workspace_dir: ~/miniforge3/conda-bld
         free_disk_space: skip
@@ -28,8 +28,8 @@ jobs:
         store_build_artifacts: false
         tools_install_dir: ~/miniforge3
         vm_image: macOS-15
-      osx_64_mpimpichpython3.12.____cpythonscalarcomplex:
-        CONFIG: osx_64_mpimpichpython3.12.____cpythonscalarcomplex
+      osx_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex:
+        CONFIG: osx_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex
         UPLOAD_PACKAGES: 'True'
         build_workspace_dir: ~/miniforge3/conda-bld
         free_disk_space: skip
@@ -38,8 +38,8 @@ jobs:
         store_build_artifacts: false
         tools_install_dir: ~/miniforge3
         vm_image: macOS-15
-      osx_64_mpimpichpython3.12.____cpythonscalarreal:
-        CONFIG: osx_64_mpimpichpython3.12.____cpythonscalarreal
+      osx_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal:
+        CONFIG: osx_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal
         UPLOAD_PACKAGES: 'True'
         build_workspace_dir: ~/miniforge3/conda-bld
         free_disk_space: skip
@@ -48,8 +48,8 @@ jobs:
         store_build_artifacts: false
         tools_install_dir: ~/miniforge3
         vm_image: macOS-15
-      osx_64_mpiopenmpipython3.11.____cpythonscalarcomplex:
-        CONFIG: osx_64_mpiopenmpipython3.11.____cpythonscalarcomplex
+      osx_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex:
+        CONFIG: osx_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex
         UPLOAD_PACKAGES: 'True'
         build_workspace_dir: ~/miniforge3/conda-bld
         free_disk_space: skip
@@ -58,8 +58,8 @@ jobs:
         store_build_artifacts: false
         tools_install_dir: ~/miniforge3
         vm_image: macOS-15
-      osx_64_mpiopenmpipython3.11.____cpythonscalarreal:
-        CONFIG: osx_64_mpiopenmpipython3.11.____cpythonscalarreal
+      osx_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal:
+        CONFIG: osx_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal
         UPLOAD_PACKAGES: 'True'
         build_workspace_dir: ~/miniforge3/conda-bld
         free_disk_space: skip
@@ -68,8 +68,8 @@ jobs:
         store_build_artifacts: false
         tools_install_dir: ~/miniforge3
         vm_image: macOS-15
-      osx_64_mpiopenmpipython3.12.____cpythonscalarcomplex:
-        CONFIG: osx_64_mpiopenmpipython3.12.____cpythonscalarcomplex
+      osx_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex:
+        CONFIG: osx_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex
         UPLOAD_PACKAGES: 'True'
         build_workspace_dir: ~/miniforge3/conda-bld
         free_disk_space: skip
@@ -78,8 +78,8 @@ jobs:
         store_build_artifacts: false
         tools_install_dir: ~/miniforge3
         vm_image: macOS-15
-      osx_64_mpiopenmpipython3.12.____cpythonscalarreal:
-        CONFIG: osx_64_mpiopenmpipython3.12.____cpythonscalarreal
+      osx_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal:
+        CONFIG: osx_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal
         UPLOAD_PACKAGES: 'True'
         build_workspace_dir: ~/miniforge3/conda-bld
         free_disk_space: skip
@@ -88,8 +88,8 @@ jobs:
         store_build_artifacts: false
         tools_install_dir: ~/miniforge3
         vm_image: macOS-15
-      osx_arm64_mpimpichpython3.11.____cpythonscalarcomplex:
-        CONFIG: osx_arm64_mpimpichpython3.11.____cpythonscalarcomplex
+      osx_64_hdf52mpimpichpython3.11.____cpythonscalarcomplex:
+        CONFIG: osx_64_hdf52mpimpichpython3.11.____cpythonscalarcomplex
         UPLOAD_PACKAGES: 'True'
         build_workspace_dir: ~/miniforge3/conda-bld
         free_disk_space: skip
@@ -97,9 +97,9 @@ jobs:
         resize_partitions: false
         store_build_artifacts: false
         tools_install_dir: ~/miniforge3
-        vm_image: macOS-15-arm64
-      osx_arm64_mpimpichpython3.11.____cpythonscalarreal:
-        CONFIG: osx_arm64_mpimpichpython3.11.____cpythonscalarreal
+        vm_image: macOS-15
+      osx_64_hdf52mpimpichpython3.11.____cpythonscalarreal:
+        CONFIG: osx_64_hdf52mpimpichpython3.11.____cpythonscalarreal
         UPLOAD_PACKAGES: 'True'
         build_workspace_dir: ~/miniforge3/conda-bld
         free_disk_space: skip
@@ -107,9 +107,9 @@ jobs:
         resize_partitions: false
         store_build_artifacts: false
         tools_install_dir: ~/miniforge3
-        vm_image: macOS-15-arm64
-      osx_arm64_mpimpichpython3.12.____cpythonscalarcomplex:
-        CONFIG: osx_arm64_mpimpichpython3.12.____cpythonscalarcomplex
+        vm_image: macOS-15
+      osx_64_hdf52mpimpichpython3.12.____cpythonscalarcomplex:
+        CONFIG: osx_64_hdf52mpimpichpython3.12.____cpythonscalarcomplex
         UPLOAD_PACKAGES: 'True'
         build_workspace_dir: ~/miniforge3/conda-bld
         free_disk_space: skip
@@ -117,9 +117,9 @@ jobs:
         resize_partitions: false
         store_build_artifacts: false
         tools_install_dir: ~/miniforge3
-        vm_image: macOS-15-arm64
-      osx_arm64_mpimpichpython3.12.____cpythonscalarreal:
-        CONFIG: osx_arm64_mpimpichpython3.12.____cpythonscalarreal
+        vm_image: macOS-15
+      osx_64_hdf52mpimpichpython3.12.____cpythonscalarreal:
+        CONFIG: osx_64_hdf52mpimpichpython3.12.____cpythonscalarreal
         UPLOAD_PACKAGES: 'True'
         build_workspace_dir: ~/miniforge3/conda-bld
         free_disk_space: skip
@@ -127,9 +127,9 @@ jobs:
         resize_partitions: false
         store_build_artifacts: false
         tools_install_dir: ~/miniforge3
-        vm_image: macOS-15-arm64
-      osx_arm64_mpiopenmpipython3.11.____cpythonscalarcomplex:
-        CONFIG: osx_arm64_mpiopenmpipython3.11.____cpythonscalarcomplex
+        vm_image: macOS-15
+      osx_64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex:
+        CONFIG: osx_64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex
         UPLOAD_PACKAGES: 'True'
         build_workspace_dir: ~/miniforge3/conda-bld
         free_disk_space: skip
@@ -137,9 +137,9 @@ jobs:
         resize_partitions: false
         store_build_artifacts: false
         tools_install_dir: ~/miniforge3
-        vm_image: macOS-15-arm64
-      osx_arm64_mpiopenmpipython3.11.____cpythonscalarreal:
-        CONFIG: osx_arm64_mpiopenmpipython3.11.____cpythonscalarreal
+        vm_image: macOS-15
+      osx_64_hdf52mpiopenmpipython3.11.____cpythonscalarreal:
+        CONFIG: osx_64_hdf52mpiopenmpipython3.11.____cpythonscalarreal
         UPLOAD_PACKAGES: 'True'
         build_workspace_dir: ~/miniforge3/conda-bld
         free_disk_space: skip
@@ -147,9 +147,9 @@ jobs:
         resize_partitions: false
         store_build_artifacts: false
         tools_install_dir: ~/miniforge3
-        vm_image: macOS-15-arm64
-      osx_arm64_mpiopenmpipython3.12.____cpythonscalarcomplex:
-        CONFIG: osx_arm64_mpiopenmpipython3.12.____cpythonscalarcomplex
+        vm_image: macOS-15
+      osx_64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex:
+        CONFIG: osx_64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex
         UPLOAD_PACKAGES: 'True'
         build_workspace_dir: ~/miniforge3/conda-bld
         free_disk_space: skip
@@ -157,9 +157,9 @@ jobs:
         resize_partitions: false
         store_build_artifacts: false
         tools_install_dir: ~/miniforge3
-        vm_image: macOS-15-arm64
-      osx_arm64_mpiopenmpipython3.12.____cpythonscalarreal:
-        CONFIG: osx_arm64_mpiopenmpipython3.12.____cpythonscalarreal
+        vm_image: macOS-15
+      osx_64_hdf52mpiopenmpipython3.12.____cpythonscalarreal:
+        CONFIG: osx_64_hdf52mpiopenmpipython3.12.____cpythonscalarreal
         UPLOAD_PACKAGES: 'True'
         build_workspace_dir: ~/miniforge3/conda-bld
         free_disk_space: skip
@@ -167,7 +167,7 @@ jobs:
         resize_partitions: false
         store_build_artifacts: false
         tools_install_dir: ~/miniforge3
-        vm_image: macOS-15-arm64
+        vm_image: macOS-15
   timeoutInMinutes: 120
   variables:
   - group: anaconda-org

@@ -1,0 +1,69 @@
+DOCKER_PLATFORM:
+- linux/amd64
+c_compiler:
+- gcc
+c_compiler_version:
+- '15'
+c_stdlib:
+- sysroot
+c_stdlib_version:
+- '2.17'
+channel_sources:
+- conda-forge
+channel_targets:
+- conda-forge main
+cxx_compiler:
+- gxx
+cxx_compiler_version:
+- '15'
+docker_image:
+- quay.io/condaforge/linux-anvil-x86_64:alma10
+fmt:
+- '12.1'
+hdf5:
+- 1.14.6
+is_abi3:
+- true
+libboost_devel:
+- '1.90'
+libptscotch:
+- 7.0.18
+libscotch:
+- 7.0.18
+mpi:
+- openmpi
+mpich:
+- '5'
+nanobind:
+- '2.12'
+nanobind_abi:
+- '19'
+openmpi:
+- '5'
+petsc:
+- '3.26'
+petsc4py:
+- '3.26'
+pin_run_as_build:
+  python:
+    min_pin: x.x
+    max_pin: x.x
+pugixml:
+- '1.15'
+python:
+- 3.12.* *_cpython
+scalar:
+- real
+slepc:
+- '3.26'
+slepc4py:
+- '3.26'
+spdlog:
+- '1.17'
+superlu_dist:
+- '9'
+target_platform:
+- linux-64
+zip_keys:
+- - c_compiler_version
+  - cxx_compiler_version
