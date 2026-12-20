@@ -1,6 +1,10 @@
 setlocal EnableDelayedExpansion
 @echo on
 
+:: The test sources are packaged after this script. Windows packages cannot
+:: contain the upstream vcpkg.json symlink, which is not needed by the tests.
+del cpp\test\vcpkg.json
+if errorlevel 1 exit 1
 
 set "CXXFLAGS=%CXXFLAGS% -DH5_BUILT_AS_DYNAMIC_LIB"
 
