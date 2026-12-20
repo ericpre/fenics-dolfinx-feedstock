@@ -66,12 +66,9 @@ outputs:
         - spdlog
         - fenics-libbasix ${{ major_minor }}
         - fenics-ufcx ${{ major_minor }}
-        - if: win
-          # these shouldn't be required,
-          # but are in INTERFACE_LINK_LIBRARIES for libscotch
-          then:
-            - zlib
-            - liblzma-devel
+        # Needed to resolve cmake dependencies of libscotch >=7.0.18
+        - zlib
+        - liblzma-devel
       run:
         # these don't have run_exports
         # but are needed at runtime for code generation
@@ -81,12 +78,9 @@ outputs:
             - ${{ pin_compatible("parmetis", upper_bound="x.x") }}
         # needs boost metadata just to CMake-load fenix-libdolfinx
         - libboost-devel
-        # need these to resolve cmake dependencies of libscotch
-        # (only on windows)
-        - if: win
-          then:
-            - zlib
-            - liblzma-devel
+        # Needed to resolve cmake dependencies of libscotch >=7.0.18
+        - zlib
+        - liblzma-devel
       run_exports:
         weak:
           - ${{ pin_subpackage("fenics-libdolfinx", upper_bound="x.x.x") }}
