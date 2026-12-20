@@ -40,23 +40,21 @@ outputs:
         - ${{ compiler("cxx") }}
         - cmake
         - ninja
-        - if: not win
-          then:
-            - pkg-config
+        - pkg-config
         - if: "mpi == 'openmpi' and build_platform != target_platform"
           then: ${{ mpi }}
       host:
         - ${{ mpi | replace("impi", "impi-devel") }}
         - if: not win
           then:
-            - libadios2
-            - libadios2 * mpi_${{ mpi }}_*
             - kahip
             - parmetis
-            - petsc
-            - petsc * ${{ scalar }}_*
             - slepc
             - superlu_dist
+        - libadios2
+        - libadios2 * mpi_${{ mpi }}_*
+        - petsc
+        - petsc * ${{ scalar }}_*
         - libboost-devel
         - hdf5 ${{ hdf5 }}.* mpi_${{ mpi }}_*
         - libscotch
@@ -83,10 +81,7 @@ outputs:
         - liblzma-devel
       run_exports:
         weak:
-          - ${{ pin_subpackage("fenics-libdolfinx", upper_bound="x.x.x") }}
-          - if: not win
-            then:
-              - petsc * ${{ scalar }}_*
+          - petsc * ${{ scalar }}_*
           - ${{ mpi | replace("impi", "impi_rt") }}
     tests:
       - script:
@@ -161,10 +156,10 @@ outputs:
         - fenics-basix ${{ major_minor }}
         - fenics-basix-nanobind-abi ${{ abi_version }}.*
         - mpi4py
+        - petsc * ${{ scalar }}_*
+        - petsc4py
         - if: not win
           then:
-            - petsc * ${{ scalar }}_*
-            - petsc4py
             - slepc
             - slepc4py
         # not actually a dependency of the Python part, but having it here
@@ -185,9 +180,9 @@ outputs:
         - cffi
         - mpi4py
         - numpy >=2
+        - petsc4py
         - if: not win
           then:
-            - petsc4py
             - slepc4py
         - fenics-basix ${{ major_minor }}
         - fenics-ffcx ${{ major_minor }}
