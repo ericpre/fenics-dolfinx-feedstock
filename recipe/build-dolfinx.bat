@@ -15,5 +15,5 @@ echo CXXFLAGS=!CXXFLAGS!
 echo CMAKE_ARGS=!CMAKE_ARGS!
 echo SKBUILD_CMAKE_ARGS=!SKBUILD_CMAKE_ARGS!
 
-%PYTHON% -m pip install -v --no-deps --no-build-isolation ./python --config-settings=cmake.verbose=true
+%PYTHON% -m pip install -v --no-deps --no-build-isolation ./python --config-settings=build.verbose=true
 if errorlevel 1 exit 1
