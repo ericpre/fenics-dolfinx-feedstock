@@ -1,0 +1,17 @@
+diff --git a/python/test/unit/la/conftest.py b/python/test/unit/la/conftest.py
+--- a/python/test/unit/la/conftest.py
++++ b/python/test/unit/la/conftest.py
+@@ -45,10 +45,11 @@
+ @pytest.fixture
+ def mat_random():
+     """Return a function that creates a random (dense) MatrixCSR for testing."""
++    # Matrices in one test share a mesh since partitioning need not be repeatable.
++    mesh = create_unit_square(MPI.COMM_WORLD, 5, 4)
++    mesh.topology.create_entities(1)
+ 
+     def _mat_random(dim0, dim1, seed, dtype, bs=[1, 1]):
+-        mesh = create_unit_square(MPI.COMM_WORLD, 5, 4)
+-        mesh.topology.create_entities(1)
+         imap0 = mesh.topology.index_map(dim0)
+         imap1 = mesh.topology.index_map(dim1)
+         sp = _cpp.la.SparsityPattern(mesh.comm, [imap0, imap1], bs)
