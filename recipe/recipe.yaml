@@ -23,6 +23,7 @@ source:
   patches:
     - adios2-windows-path.patch
     - petsc-caster-windows.patch
+    - petsc-library-windows.patch
 
 build:
   number: ${{ (build | int + 100) if scalar == 'real' else build }}

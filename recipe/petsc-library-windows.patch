@@ -1,0 +1,23 @@
+diff --git a/python/dolfinx/fem/petsc.py b/python/dolfinx/fem/petsc.py
+--- a/python/dolfinx/fem/petsc.py
++++ b/python/dolfinx/fem/petsc.py
+@@ -1670,10 +1670,15 @@
+ 
+     petsc_dir = _petsc4py.get_config()["PETSC_DIR"]
+     petsc_arch = _petsc4py.lib.getPathArchPETSc()[1]
+-    candidate_paths = [
+-        os.path.join(petsc_dir, petsc_arch, "lib", "libpetsc.so"),
+-        os.path.join(petsc_dir, petsc_arch, "lib", "libpetsc.dylib"),
+-    ]
++    if os.name == "nt":
++        candidate_paths = [
++            os.path.join(petsc_dir, petsc_arch, "bin", "libpetsc.dll")
++        ]
++    else:
++        candidate_paths = [
++            os.path.join(petsc_dir, petsc_arch, "lib", "libpetsc.so"),
++            os.path.join(petsc_dir, petsc_arch, "lib", "libpetsc.dylib"),
++        ]
+     exists_paths = []
+     for candidate_path in candidate_paths:
+         if os.path.exists(candidate_path):
