@@ -22,6 +22,7 @@ source:
   sha256: 4df167823d316da519c1b2f8d5d0afc20de1405de601dab51da67a405b25cc2f
   patches:
     - adios2-windows-path.patch
+    - petsc-caster-windows.patch
 
 build:
   number: ${{ (build | int + 100) if scalar == 'real' else build }}
