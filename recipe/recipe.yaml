@@ -211,7 +211,8 @@ outputs:
           run:
             - python ${{ "3.13.*" if build_abi3 else "" }}
             - pip
-            - pytest >=6
+            # DOLFINx 0.11 passes NumPy scalars as pytest.approx tolerances.
+            - pytest >=6,<9
             - if: win
               then:
                 # workaround pip check on Windows
