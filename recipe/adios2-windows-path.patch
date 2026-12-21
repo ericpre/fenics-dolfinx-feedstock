@@ -1,0 +1,12 @@
+diff --git a/cpp/dolfinx/io/ADIOS2Writers.cpp b/cpp/dolfinx/io/ADIOS2Writers.cpp
+--- a/cpp/dolfinx/io/ADIOS2Writers.cpp
++++ b/cpp/dolfinx/io/ADIOS2Writers.cpp
+@@ -24,7 +24,7 @@
+ {
+   _io->SetEngine(std::move(engine));
+   _engine = std::make_unique<adios2::Engine>(
+-      _io->Open(filename, adios2::Mode::Write));
++      _io->Open(filename.string(), adios2::Mode::Write));
+ }
+ //-----------------------------------------------------------------------------
+ ADIOS2Writer::~ADIOS2Writer() { close(); }
