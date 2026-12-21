@@ -6,6 +6,7 @@ if errorlevel 1 exit 1
 
 cmake %CMAKE_ARGS% ^
   -G Ninja ^
+  -D CMAKE_EXE_LINKER_FLAGS=/STACK:8388608 ^
   --debug-output --debug-trycompile ^
   -D "CMAKE_TOOLCHAIN_FILE=%cd%\impi-toolchain.cmake" ^
   -D HDF5_NO_FIND_PACKAGE_CONFIG_FILE=ON ^
