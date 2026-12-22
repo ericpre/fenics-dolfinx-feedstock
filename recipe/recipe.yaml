@@ -24,8 +24,6 @@ source:
     - adios2-windows-path.patch
     - petsc-caster-windows.patch
     - petsc-library-windows.patch
-    # remove in dolfinx 0.12: https://github.com/FEniCS/dolfinx/pull/4654
-    - matmul-test-mesh.patch
 
 build:
   number: ${{ (build | int + 100) if scalar == 'real' else build }}
@@ -213,8 +211,7 @@ outputs:
           run:
             - python ${{ "3.13.*" if build_abi3 else "" }}
             - pip
-            # DOLFINx 0.11 passes NumPy scalars as pytest.approx tolerances.
-            - pytest >=6,<9
+            - pytest >=6
             - if: win
               then:
                 # workaround pip check on Windows
