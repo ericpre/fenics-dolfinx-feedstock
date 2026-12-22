@@ -22,7 +22,7 @@ jobs:
       max-parallel: 50
       matrix:
         include:
-          - CONFIG: linux_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex
+          - CONFIG: linux_64_mpimpichpython3.11.____cpythonscalarcomplex
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
@@ -34,7 +34,7 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal
+          - CONFIG: linux_64_mpimpichpython3.11.____cpythonscalarreal
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
@@ -46,7 +46,7 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex
+          - CONFIG: linux_64_mpimpichpython3.12.____cpythonscalarcomplex
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
@@ -58,7 +58,7 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal
+          - CONFIG: linux_64_mpimpichpython3.12.____cpythonscalarreal
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
@@ -70,7 +70,7 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex
+          - CONFIG: linux_64_mpiopenmpipython3.11.____cpythonscalarcomplex
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
@@ -82,7 +82,7 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal
+          - CONFIG: linux_64_mpiopenmpipython3.11.____cpythonscalarreal
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
@@ -94,7 +94,7 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex
+          - CONFIG: linux_64_mpiopenmpipython3.12.____cpythonscalarcomplex
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
@@ -106,7 +106,7 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal
+          - CONFIG: linux_64_mpiopenmpipython3.12.____cpythonscalarreal
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
@@ -118,103 +118,7 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_hdf52mpimpichpython3.11.____cpythonscalarcomplex
-            DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
-            STORE_BUILD_ARTIFACTS: False
-            UPLOAD_PACKAGES: True
-            build_workspace_dir: build_artifacts
-            docker_run_args: 
-            free_disk_space: skip
-            os: ubuntu
-            pagefile_size: 0
-            resize_partitions: False
-            runs_on: ['ubuntu-latest']
-            tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_hdf52mpimpichpython3.11.____cpythonscalarreal
-            DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
-            STORE_BUILD_ARTIFACTS: False
-            UPLOAD_PACKAGES: True
-            build_workspace_dir: build_artifacts
-            docker_run_args: 
-            free_disk_space: skip
-            os: ubuntu
-            pagefile_size: 0
-            resize_partitions: False
-            runs_on: ['ubuntu-latest']
-            tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_hdf52mpimpichpython3.12.____cpythonscalarcomplex
-            DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
-            STORE_BUILD_ARTIFACTS: False
-            UPLOAD_PACKAGES: True
-            build_workspace_dir: build_artifacts
-            docker_run_args: 
-            free_disk_space: skip
-            os: ubuntu
-            pagefile_size: 0
-            resize_partitions: False
-            runs_on: ['ubuntu-latest']
-            tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_hdf52mpimpichpython3.12.____cpythonscalarreal
-            DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
-            STORE_BUILD_ARTIFACTS: False
-            UPLOAD_PACKAGES: True
-            build_workspace_dir: build_artifacts
-            docker_run_args: 
-            free_disk_space: skip
-            os: ubuntu
-            pagefile_size: 0
-            resize_partitions: False
-            runs_on: ['ubuntu-latest']
-            tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex
-            DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
-            STORE_BUILD_ARTIFACTS: False
-            UPLOAD_PACKAGES: True
-            build_workspace_dir: build_artifacts
-            docker_run_args: 
-            free_disk_space: skip
-            os: ubuntu
-            pagefile_size: 0
-            resize_partitions: False
-            runs_on: ['ubuntu-latest']
-            tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_hdf52mpiopenmpipython3.11.____cpythonscalarreal
-            DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
-            STORE_BUILD_ARTIFACTS: False
-            UPLOAD_PACKAGES: True
-            build_workspace_dir: build_artifacts
-            docker_run_args: 
-            free_disk_space: skip
-            os: ubuntu
-            pagefile_size: 0
-            resize_partitions: False
-            runs_on: ['ubuntu-latest']
-            tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex
-            DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
-            STORE_BUILD_ARTIFACTS: False
-            UPLOAD_PACKAGES: True
-            build_workspace_dir: build_artifacts
-            docker_run_args: 
-            free_disk_space: skip
-            os: ubuntu
-            pagefile_size: 0
-            resize_partitions: False
-            runs_on: ['ubuntu-latest']
-            tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_hdf52mpiopenmpipython3.12.____cpythonscalarreal
-            DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
-            STORE_BUILD_ARTIFACTS: False
-            UPLOAD_PACKAGES: True
-            build_workspace_dir: build_artifacts
-            docker_run_args: 
-            free_disk_space: skip
-            os: ubuntu
-            pagefile_size: 0
-            resize_partitions: False
-            runs_on: ['ubuntu-latest']
-            tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex
+          - CONFIG: linux_aarch64_mpimpichpython3.11.____cpythonscalarcomplex
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma10
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
@@ -226,7 +130,7 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal
+          - CONFIG: linux_aarch64_mpimpichpython3.11.____cpythonscalarreal
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma10
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
@@ -238,7 +142,7 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex
+          - CONFIG: linux_aarch64_mpimpichpython3.12.____cpythonscalarcomplex
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma10
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
@@ -250,7 +154,7 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal
+          - CONFIG: linux_aarch64_mpimpichpython3.12.____cpythonscalarreal
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma10
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
@@ -262,7 +166,7 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex
+          - CONFIG: linux_aarch64_mpiopenmpipython3.11.____cpythonscalarcomplex
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma10
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
@@ -274,7 +178,7 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal
+          - CONFIG: linux_aarch64_mpiopenmpipython3.11.____cpythonscalarreal
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma10
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
@@ -286,7 +190,7 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex
+          - CONFIG: linux_aarch64_mpiopenmpipython3.12.____cpythonscalarcomplex
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma10
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
@@ -298,7 +202,7 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal
+          - CONFIG: linux_aarch64_mpiopenmpipython3.12.____cpythonscalarreal
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma10
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
@@ -310,106 +214,10 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_hdf52mpimpichpython3.11.____cpythonscalarcomplex
-            DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma10
+          - CONFIG: osx_arm64_mpimpichpython3.11.____cpythonscalarcomplex
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_workspace_dir: build_artifacts
-            docker_run_args: 
-            free_disk_space: skip
-            os: ubuntu
-            pagefile_size: 0
-            resize_partitions: False
-            runs_on: ['ubuntu-24.04-arm']
-            tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_hdf52mpimpichpython3.11.____cpythonscalarreal
-            DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma10
-            STORE_BUILD_ARTIFACTS: False
-            UPLOAD_PACKAGES: True
-            build_workspace_dir: build_artifacts
-            docker_run_args: 
-            free_disk_space: skip
-            os: ubuntu
-            pagefile_size: 0
-            resize_partitions: False
-            runs_on: ['ubuntu-24.04-arm']
-            tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_hdf52mpimpichpython3.12.____cpythonscalarcomplex
-            DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma10
-            STORE_BUILD_ARTIFACTS: False
-            UPLOAD_PACKAGES: True
-            build_workspace_dir: build_artifacts
-            docker_run_args: 
-            free_disk_space: skip
-            os: ubuntu
-            pagefile_size: 0
-            resize_partitions: False
-            runs_on: ['ubuntu-24.04-arm']
-            tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_hdf52mpimpichpython3.12.____cpythonscalarreal
-            DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma10
-            STORE_BUILD_ARTIFACTS: False
-            UPLOAD_PACKAGES: True
-            build_workspace_dir: build_artifacts
-            docker_run_args: 
-            free_disk_space: skip
-            os: ubuntu
-            pagefile_size: 0
-            resize_partitions: False
-            runs_on: ['ubuntu-24.04-arm']
-            tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex
-            DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma10
-            STORE_BUILD_ARTIFACTS: False
-            UPLOAD_PACKAGES: True
-            build_workspace_dir: build_artifacts
-            docker_run_args: 
-            free_disk_space: skip
-            os: ubuntu
-            pagefile_size: 0
-            resize_partitions: False
-            runs_on: ['ubuntu-24.04-arm']
-            tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_hdf52mpiopenmpipython3.11.____cpythonscalarreal
-            DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma10
-            STORE_BUILD_ARTIFACTS: False
-            UPLOAD_PACKAGES: True
-            build_workspace_dir: build_artifacts
-            docker_run_args: 
-            free_disk_space: skip
-            os: ubuntu
-            pagefile_size: 0
-            resize_partitions: False
-            runs_on: ['ubuntu-24.04-arm']
-            tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex
-            DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma10
-            STORE_BUILD_ARTIFACTS: False
-            UPLOAD_PACKAGES: True
-            build_workspace_dir: build_artifacts
-            docker_run_args: 
-            free_disk_space: skip
-            os: ubuntu
-            pagefile_size: 0
-            resize_partitions: False
-            runs_on: ['ubuntu-24.04-arm']
-            tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_hdf52mpiopenmpipython3.12.____cpythonscalarreal
-            DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma10
-            STORE_BUILD_ARTIFACTS: False
-            UPLOAD_PACKAGES: True
-            build_workspace_dir: build_artifacts
-            docker_run_args: 
-            free_disk_space: skip
-            os: ubuntu
-            pagefile_size: 0
-            resize_partitions: False
-            runs_on: ['ubuntu-24.04-arm']
-            tools_install_dir: ~/miniforge3
-          - CONFIG: osx_arm64_hdf51.14.6mpimpichpython3.11.____cpythonscalarcomplex
-            STORE_BUILD_ARTIFACTS: False
-            UPLOAD_PACKAGES: True
-            build_workspace_dir: ~/miniforge3/conda-bld
+            build_workspace_dir: /opt/conda-bld
             docker_run_args: 
             free_disk_space: skip
             os: macos
@@ -417,10 +225,10 @@ jobs:
             resize_partitions: False
             runs_on: ['macos-15']
             tools_install_dir: ~/miniforge3
-          - CONFIG: osx_arm64_hdf51.14.6mpimpichpython3.11.____cpythonscalarreal
+          - CONFIG: osx_arm64_mpimpichpython3.11.____cpythonscalarreal
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_workspace_dir: ~/miniforge3/conda-bld
+            build_workspace_dir: /opt/conda-bld
             docker_run_args: 
             free_disk_space: skip
             os: macos
@@ -428,10 +236,10 @@ jobs:
             resize_partitions: False
             runs_on: ['macos-15']
             tools_install_dir: ~/miniforge3
-          - CONFIG: osx_arm64_hdf51.14.6mpimpichpython3.12.____cpythonscalarcomplex
+          - CONFIG: osx_arm64_mpimpichpython3.12.____cpythonscalarcomplex
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_workspace_dir: ~/miniforge3/conda-bld
+            build_workspace_dir: /opt/conda-bld
             docker_run_args: 
             free_disk_space: skip
             os: macos
@@ -439,10 +247,10 @@ jobs:
             resize_partitions: False
             runs_on: ['macos-15']
             tools_install_dir: ~/miniforge3
-          - CONFIG: osx_arm64_hdf51.14.6mpimpichpython3.12.____cpythonscalarreal
+          - CONFIG: osx_arm64_mpimpichpython3.12.____cpythonscalarreal
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_workspace_dir: ~/miniforge3/conda-bld
+            build_workspace_dir: /opt/conda-bld
             docker_run_args: 
             free_disk_space: skip
             os: macos
@@ -450,10 +258,10 @@ jobs:
             resize_partitions: False
             runs_on: ['macos-15']
             tools_install_dir: ~/miniforge3
-          - CONFIG: osx_arm64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarcomplex
+          - CONFIG: osx_arm64_mpiopenmpipython3.11.____cpythonscalarcomplex
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_workspace_dir: ~/miniforge3/conda-bld
+            build_workspace_dir: /opt/conda-bld
             docker_run_args: 
             free_disk_space: skip
             os: macos
@@ -461,10 +269,10 @@ jobs:
             resize_partitions: False
             runs_on: ['macos-15']
             tools_install_dir: ~/miniforge3
-          - CONFIG: osx_arm64_hdf51.14.6mpiopenmpipython3.11.____cpythonscalarreal
+          - CONFIG: osx_arm64_mpiopenmpipython3.11.____cpythonscalarreal
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_workspace_dir: ~/miniforge3/conda-bld
+            build_workspace_dir: /opt/conda-bld
             docker_run_args: 
             free_disk_space: skip
             os: macos
@@ -472,10 +280,10 @@ jobs:
             resize_partitions: False
             runs_on: ['macos-15']
             tools_install_dir: ~/miniforge3
-          - CONFIG: osx_arm64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarcomplex
+          - CONFIG: osx_arm64_mpiopenmpipython3.12.____cpythonscalarcomplex
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_workspace_dir: ~/miniforge3/conda-bld
+            build_workspace_dir: /opt/conda-bld
             docker_run_args: 
             free_disk_space: skip
             os: macos
@@ -483,10 +291,10 @@ jobs:
             resize_partitions: False
             runs_on: ['macos-15']
             tools_install_dir: ~/miniforge3
-          - CONFIG: osx_arm64_hdf51.14.6mpiopenmpipython3.12.____cpythonscalarreal
+          - CONFIG: osx_arm64_mpiopenmpipython3.12.____cpythonscalarreal
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_workspace_dir: ~/miniforge3/conda-bld
+            build_workspace_dir: /opt/conda-bld
             docker_run_args: 
             free_disk_space: skip
             os: macos
@@ -494,95 +302,7 @@ jobs:
             resize_partitions: False
             runs_on: ['macos-15']
             tools_install_dir: ~/miniforge3
-          - CONFIG: osx_arm64_hdf52mpimpichpython3.11.____cpythonscalarcomplex
-            STORE_BUILD_ARTIFACTS: False
-            UPLOAD_PACKAGES: True
-            build_workspace_dir: ~/miniforge3/conda-bld
-            docker_run_args: 
-            free_disk_space: skip
-            os: macos
-            pagefile_size: 0
-            resize_partitions: False
-            runs_on: ['macos-15']
-            tools_install_dir: ~/miniforge3
-          - CONFIG: osx_arm64_hdf52mpimpichpython3.11.____cpythonscalarreal
-            STORE_BUILD_ARTIFACTS: False
-            UPLOAD_PACKAGES: True
-            build_workspace_dir: ~/miniforge3/conda-bld
-            docker_run_args: 
-            free_disk_space: skip
-            os: macos
-            pagefile_size: 0
-            resize_partitions: False
-            runs_on: ['macos-15']
-            tools_install_dir: ~/miniforge3
-          - CONFIG: osx_arm64_hdf52mpimpichpython3.12.____cpythonscalarcomplex
-            STORE_BUILD_ARTIFACTS: False
-            UPLOAD_PACKAGES: True
-            build_workspace_dir: ~/miniforge3/conda-bld
-            docker_run_args: 
-            free_disk_space: skip
-            os: macos
-            pagefile_size: 0
-            resize_partitions: False
-            runs_on: ['macos-15']
-            tools_install_dir: ~/miniforge3
-          - CONFIG: osx_arm64_hdf52mpimpichpython3.12.____cpythonscalarreal
-            STORE_BUILD_ARTIFACTS: False
-            UPLOAD_PACKAGES: True
-            build_workspace_dir: ~/miniforge3/conda-bld
-            docker_run_args: 
-            free_disk_space: skip
-            os: macos
-            pagefile_size: 0
-            resize_partitions: False
-            runs_on: ['macos-15']
-            tools_install_dir: ~/miniforge3
-          - CONFIG: osx_arm64_hdf52mpiopenmpipython3.11.____cpythonscalarcomplex
-            STORE_BUILD_ARTIFACTS: False
-            UPLOAD_PACKAGES: True
-            build_workspace_dir: ~/miniforge3/conda-bld
-            docker_run_args: 
-            free_disk_space: skip
-            os: macos
-            pagefile_size: 0
-            resize_partitions: False
-            runs_on: ['macos-15']
-            tools_install_dir: ~/miniforge3
-          - CONFIG: osx_arm64_hdf52mpiopenmpipython3.11.____cpythonscalarreal
-            STORE_BUILD_ARTIFACTS: False
-            UPLOAD_PACKAGES: True
-            build_workspace_dir: ~/miniforge3/conda-bld
-            docker_run_args: 
-            free_disk_space: skip
-            os: macos
-            pagefile_size: 0
-            resize_partitions: False
-            runs_on: ['macos-15']
-            tools_install_dir: ~/miniforge3
-          - CONFIG: osx_arm64_hdf52mpiopenmpipython3.12.____cpythonscalarcomplex
-            STORE_BUILD_ARTIFACTS: False
-            UPLOAD_PACKAGES: True
-            build_workspace_dir: ~/miniforge3/conda-bld
-            docker_run_args: 
-            free_disk_space: skip
-            os: macos
-            pagefile_size: 0
-            resize_partitions: False
-            runs_on: ['macos-15']
-            tools_install_dir: ~/miniforge3
-          - CONFIG: osx_arm64_hdf52mpiopenmpipython3.12.____cpythonscalarreal
-            STORE_BUILD_ARTIFACTS: False
-            UPLOAD_PACKAGES: True
-            build_workspace_dir: ~/miniforge3/conda-bld
-            docker_run_args: 
-            free_disk_space: skip
-            os: macos
-            pagefile_size: 0
-            resize_partitions: False
-            runs_on: ['macos-15']
-            tools_install_dir: ~/miniforge3
-          - CONFIG: win_64_hdf51.14.6python3.11.____cpython
+          - CONFIG: win_64_python3.11.____cpython
             CF_BUILD_PLATFORM: win-64
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
@@ -594,31 +314,7 @@ jobs:
             resize_partitions: False
             runs_on: ['windows-2022']
             tools_install_dir: D:\Miniforge
-          - CONFIG: win_64_hdf51.14.6python3.12.____cpython
-            CF_BUILD_PLATFORM: win-64
-            STORE_BUILD_ARTIFACTS: False
-            UPLOAD_PACKAGES: True
-            build_workspace_dir: D:\\bld\\
-            docker_run_args: 
-            free_disk_space: skip
-            os: windows
-            pagefile_size: 0
-            resize_partitions: False
-            runs_on: ['windows-2022']
-            tools_install_dir: D:\Miniforge
-          - CONFIG: win_64_hdf52python3.11.____cpython
-            CF_BUILD_PLATFORM: win-64
-            STORE_BUILD_ARTIFACTS: False
-            UPLOAD_PACKAGES: True
-            build_workspace_dir: D:\\bld\\
-            docker_run_args: 
-            free_disk_space: skip
-            os: windows
-            pagefile_size: 0
-            resize_partitions: False
-            runs_on: ['windows-2022']
-            tools_install_dir: D:\Miniforge
-          - CONFIG: win_64_hdf52python3.12.____cpython
+          - CONFIG: win_64_python3.12.____cpython
             CF_BUILD_PLATFORM: win-64
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
