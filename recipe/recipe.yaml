@@ -46,7 +46,7 @@ outputs:
         - ${{ compiler("cxx") }}
         - cmake
         - ninja
-        - pkg-config
+        - pkgconf
         - if: "mpi == 'openmpi' and build_platform != target_platform"
           then: ${{ mpi }}
       host:
@@ -112,7 +112,7 @@ outputs:
                 - ${{ stdlib("c") }}
             - if: win
               then: impi-devel
-            - pkg-config
+            - pkgconf
             - cmake
             - catch2 3.*
             - ninja
@@ -134,7 +134,7 @@ outputs:
         - ${{ compiler("cxx") }}
         - cmake
         - ninja
-        - pkg-config
+        - pkgconf
         - fenics-basix-nanobind-abi ${{ abi_version }}.*
         - if: build_platform != target_platform
           then:
@@ -181,7 +181,7 @@ outputs:
             - ${{ compiler("c") }}
           else:
             - ${{ c_compiler | default("bot") }} >=${{ c_compiler_version | default("0") }}
-        - pkg-config
+        - pkgconf
         - ${{ pin_subpackage("fenics-libdolfinx", exact=True) }}
         - cffi
         - mpi4py
